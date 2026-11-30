@@ -26,10 +26,11 @@ public class Router {
 	}
 	
 	public Intents lightroute(String q) throws Exception{
-		//TODO: FIRST-LEVEL TESTING DONE FOR THE FOLLOWING CATEGORIES
+		//TODO: FIRST-LEVEL TESTING DONE FOR THE FOLLOWING CATEGORIES:
 		//DATA
 		//CHAT/UNKNOWN
-		//
+		//CORRELATION
+		//TODO: RISK IMPORTANCE
 		
 	    //String q = StringUtilsDTO.normalizeQuery(query);
 	    System.out.println("[ROUTER] routing request: "+q);

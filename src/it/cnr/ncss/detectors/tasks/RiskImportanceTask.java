@@ -19,8 +19,8 @@ import weka.core.Instances;
 public class RiskImportanceTask extends AbstractTask {
 
 	public static String cached_model;
-	ContributionReport report;
 	ImportanceReport importanceReport;
+	private String raw;
 	
 	public RiskImportanceTask(Llm ollama) throws Exception {
 		super(ollama);
@@ -77,6 +77,89 @@ public class RiskImportanceTask extends AbstractTask {
 		
 		String answer = generateAnswer(question);
 		return answer;
+	}
+	
+	
+	
+
+	@Override
+	public String generateAnswer(String query) {
+
+		System.out.println("\n[RISK IMPORTANCE] ANSWER QUERY START");
+
+		try {
+			raw = "";
+			if (importanceReport == null) {
+				raw = "Sorry, I could not manage the requested query for correlation\n";
+			} else { 
+					
+						raw = "Report of the variables characterising ecosystem risk in the analysed area:\n";
+						raw += formatImportanceReport(importanceReport);
+			}
+
+			System.out.println("\n[RISK IMPORTANCE] RAW ANSWER: \n"+raw);
+			
+			System.out.println("\n[RISK IMPORTANCE] ANSWER QUERY END");
+			
+			
+			String answer = super.generateAnswer(query);
+			
+			answer+="\n\n**Complete characterisation report:**\n\n"+raw;
+			
+			return answer.trim();
+
+		} catch (Exception e) {
+			System.out.println("[CORRELATION ERROR] " + e.getMessage());
+			return "An error occurred while generating the answer for risk importance request.";
+		}
+
+	}
+	
+	private String formatImportanceReport(ImportanceReport importanceReport) {
+		StringBuffer sb = new StringBuffer();
+		sb.append("\nVariables that characterise ecosystem risk because they have averagely high values in the high-risk areas:\n");
+		for (String variable : importanceReport.variable_ranking) {
+			
+				sb.append(variable + "\n");
+			
+		}
+		
+		sb.append("\nVariables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:\n");
+		for (String variable : importanceReport.lesser_contributing_variables) {
+			
+				sb.append(variable + "\n");
+			
+		}
+		
+		return sb.toString();
+
+	}
+	
+	@Override
+	public String buildPrompt(String query, List<String> docs, String promptFile) throws Exception {
+
+		String context = "";
+		if (docs != null) {
+			context = String.join("\n\n", docs.stream().toList());
+		}
+
+		String promptText = StringUtilsDTO.getText(new File(answerFile));
+		String uuid = "" + UUID.randomUUID();
+		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_template_" + uuid + ".txt"),
+				promptText);
+
+		promptText = promptText.replace("{{USER_REQUEST}}", query);
+		promptText = promptText.replace("{{CHARACTERIZATION}}", raw);
+		promptText = promptText.replace("{{CONTEXTUAL_INFORMATION}}", context);
+
+		// System.out.println("[CORRELATION] prompt:\n"+promptText);
+		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_" + uuid + ".txt"), promptText);
+
+		String prompt = """
+				%s
+				""".formatted(promptText);
+
+		return prompt;
 	}
 	
 	/*
@@ -185,6 +268,7 @@ public class RiskImportanceTask extends AbstractTask {
 		return answer;
 	}
 */
+	/*
 	@Override
 	public String buildPrompt(String query, List<String> docs, String promptFile) throws Exception {
 
@@ -192,12 +276,7 @@ public class RiskImportanceTask extends AbstractTask {
 		if (docs != null) {
 			context = String.join("\n\n", docs.stream().toList());
 		}
-/*
-		report.context.add(
-		        context
-		);
-	*/	
-		String promptText = StringUtilsDTO.getText(new File(answerFile));
+ 		String promptText = StringUtilsDTO.getText(new File(answerFile));
 		String uuid = ""+UUID.randomUUID();
 		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_template_"+uuid+".txt"),promptText);
 
@@ -218,7 +297,7 @@ public class RiskImportanceTask extends AbstractTask {
 		//System.out.println("[RISK IMPORTANCE] prompt:\n" + prompt);
 		return prompt;
 	}
-	
+	*/
 	public class ImportanceReport {
 		
 		public String report;
@@ -262,58 +341,5 @@ public class RiskImportanceTask extends AbstractTask {
 		
 	}
 	
-	public class ContributionReport {
 
-	    public Analysis analysis;
-	    public Contributors contributors;
-	    public List<String> context;
-
-	    public ContributionReport() {
-	        this.contributors = new Contributors();
-	        this.context = new ArrayList<>();
-	    }
-
-	    public static class Analysis {
-	        public String target;
-	        public String unit;
-	        public String ranking;
-
-	        public Analysis(String target, String unit, String ranking) {
-	            this.target = target;
-	            this.unit = unit;
-	            this.ranking = ranking;
-	        }
-	    }
-
-	    public static class Contributors {
-	        public List<Contribution> positive = new ArrayList<>();
-	        public List<Contribution> negative = new ArrayList<>();
-	        public List<Contribution> negligible = new ArrayList<>();
-	    }
-
-	    public static class Contribution {
-	        public String variable;
-	        public Double value;
-	        public String explanation;
-
-	        public Contribution(String variable, String explanation, Double value) {
-	            this.variable = variable;
-	            this.explanation = explanation;
-	            this.value = value;
-	        }
-
-	        public Contribution(String variable,String explanation) {
-	            this.variable = variable;
-	            this.explanation = explanation;
-	            this.value = null;
-	        }
-	    }
-
-	    public String toJson() throws Exception {
-	        ObjectMapper mapper = new ObjectMapper();
-	        mapper.enable(SerializationFeature.INDENT_OUTPUT);
-	        return mapper.writeValueAsString(this);
-	    }
-	}
-	
 }
