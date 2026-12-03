@@ -80,14 +80,16 @@ public class DigitalTwin {
 
 		
 		//String query = "Which environmental variables are most strongly associated with biodiversity patterns in the Massaciuccoli basin?";
-		String query = "How does tree cover affect ecosystem stability?";
+		//String query = "How could increasing temperature affect the Massaciuccoli lake ecosystem?";
 		
 		// String query = "which factors increase temperature?";
 		// String query = "which factors have no effect on temperature?";
 		// String query = "Does tree cover alone control biodiversity?";
 		// String query = "How does biodiversity influence ecosystem risk in the
 		// Massaciuccoli basin?";
-
+		
+		String query = "Can you assess ecosystem risk if climatic stress increases but habitat cover improves?";
+		
 		DigitalTwin dt = new DigitalTwin();
 		
 		String answer = dt.manageRequest(query);

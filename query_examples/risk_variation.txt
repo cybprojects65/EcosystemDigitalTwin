@@ -109,26 +109,6 @@ What happens to ecosystem risk when grassland cover decreases from 80% to 40%?
 What happens to ecosystem risk when grassland cover increases from 40% to 80%?
 What happens to ecosystem risk when evapotranspiration increases by 25%?
 What happens to ecosystem risk when land imperviousness changes from 10% to 30%?
-Compare ecosystem risk between a warmer scenario and a cooler scenario.
-Compare ecosystem risk between a wetter scenario and a drier scenario.
-Compare ecosystem risk between a high-biodiversity scenario and a low-biodiversity scenario.
-Compare ecosystem risk between increased tree cover and reduced tree cover.
-Compare ecosystem risk between increased grassland presence and reduced grassland presence.
-Compare ecosystem risk between high evapotranspiration and low evapotranspiration.
-Compare ecosystem risk between high land imperviousness and low land imperviousness.
-Compare ecosystem risk between stable land use and strong land-use change.
-Compare ecosystem risk between high vegetation productivity and low vegetation productivity.
-Compare ecosystem risk between habitat restoration and habitat degradation.
-Which ecological variables are represented in the dataset?
-Which environmental stressors are represented in the Massaciuccoli basin dataset?
-Which variables can be modified in an ecosystem-risk scenario?
-Which variables should be considered when simulating ecosystem risk?
-Which climatic variables are represented in the ecosystem-risk assessment?
-Which habitat variables are represented in the ecosystem-risk assessment?
-Which biodiversity-related variables are represented in the dataset?
-Which land-cover variables are included in the ecosystem-risk analysis?
-Which variables describe vegetation conditions in the Massaciuccoli basin?
-Which variables describe recent environmental change in the dataset?
 Can you assess ecosystem risk if climatic stress increases but habitat cover improves?
 Can you assess ecosystem risk if habitat degradation worsens but biodiversity remains stable?
 Can you assess ecosystem risk if biodiversity improves but evapotranspiration increases?

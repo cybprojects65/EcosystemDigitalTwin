@@ -30,7 +30,8 @@ public class Router {
 		//DATA
 		//CHAT/UNKNOWN
 		//CORRELATION
-		//TODO: RISK IMPORTANCE
+		//RISK IMPORTANCE
+		//TODO: RISK VARIATION
 		
 	    //String q = StringUtilsDTO.normalizeQuery(query);
 	    System.out.println("[ROUTER] routing request: "+q);
