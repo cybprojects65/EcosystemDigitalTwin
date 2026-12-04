@@ -75,11 +75,11 @@ public class DataTask extends AbstractTask {
 
 			if (compliantData.length() > 0) {
 
-				raw = "Here are the current live data that most comply to the request:\n";
+				raw = "Here are the current average data that most comply to the request:\n";
 				raw += compliantData + "\n";
-				raw += "Additionally, the overall live data currently available are the following:\n";
+				raw += "Additionally, the overall variables and related averages currently available are the following:\n";
 			} else {
-				raw = "The overall live data currently available are the following:\n";
+				raw = "The overall variables and related averages currently available are the following:\n";
 			}
 
 			raw += availableData + "\n";

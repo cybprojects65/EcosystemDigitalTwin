@@ -12,6 +12,7 @@ public class OllamaResponse {
 	    public String done_reason;
 	    public Integer prompt_eval_count;
 	    public Integer eval_count;
+	    public String thinking;
 	    
 	    public String asString() {
 	    	String res = "model:"+model+"\n"+"creation date"+created_at+"\n"+"done:"+done+"\n"+"reason:"+done_reason+"\n"+"answer:"+response+"\n";

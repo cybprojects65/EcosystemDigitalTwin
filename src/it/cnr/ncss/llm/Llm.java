@@ -114,6 +114,7 @@ public class Llm {
 		public String prompt;
 		public boolean stream;
 		public Map<String, Object> options;
+		public Boolean think;
 		
 	}
 
@@ -136,6 +137,7 @@ public class Llm {
 		req.options.put("temperature", Integer.parseInt(config.getProperty("temperature")));
 		req.options.put("top_p", Integer.parseInt(config.getProperty("top_p")));
 		req.options.put("seed", 42);
+		req.think = false;
 		
 		String json = mapper.writeValueAsString(req);
 
@@ -180,7 +182,17 @@ public class Llm {
 		System.out.println("[LLM] prompt_eval_count: " + responseObj.prompt_eval_count);
 		System.out.println("[LLM] response chars: " + responseObj.response.length());
 		System.out.println("[LLM] eval_count: " + responseObj.eval_count);
-		
+		System.out.println("[LLM] done: " + responseObj.done);
+		System.out.println("[LLM] done_reason: " + responseObj.done_reason);
+		System.out.println("[LLM] eval_count: " + responseObj.eval_count);
+
+		System.out.println("[LLM] thinking chars: "
+			    + (responseObj.thinking == null ? 0 : responseObj.thinking.length()));
+
+			System.out.println("[LLM] response chars: "
+			    + (responseObj.response == null ? 0 : responseObj.response.length()));
+			
+			
 		return responseObj.response;
 	}
 	
