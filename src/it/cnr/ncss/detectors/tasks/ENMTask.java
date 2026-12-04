@@ -25,6 +25,9 @@ public class ENMTask extends AbstractTask {
 	}
 
 	private String report;
+	private String raw;
+	ENMData enm_data;
+	SpatialStats ecological_stats;
 	
 	@Override
 	public String handle(String question) throws Exception {
@@ -53,12 +56,12 @@ public class ENMTask extends AbstractTask {
 		
 		System.out.println("[ENM Task] training Maximum Entropy model for "+enm_scenario.species_name);
 		ENMManager enm = new ENMManager(kb);
-		ENMData enm_data = enm.trainMaxEnt(asc_file_folder, occurrenceData);
+		enm_data = enm.trainMaxEnt(asc_file_folder, occurrenceData);
 		
 		System.out.println("[ENM Task] extracting spatial characterization");
 		
 		SpatialAnalysis spatial = new SpatialAnalysis();
-		SpatialStats ecological_stats = spatial.clusterBinarySpace(enm_data.distribution_binarized());
+		ecological_stats = spatial.clusterBinarySpace(enm_data.distribution_binarized());
 		
 		System.out.println("[ENM Task] summarising the extracted information:\n");
 		
@@ -75,6 +78,45 @@ public class ENMTask extends AbstractTask {
 		return answer;
 	}
 	
+	@Override
+	public String generateAnswer(String query) {
+
+		System.out.println("\n[ENM Task] ANSWER QUERY START");
+
+		try {
+			raw = "";
+			if (enm_data == null) {
+				raw = "Sorry, I could not manage the requested query for correlation\n";
+			} else { 
+					
+						raw = "Technical report of the habitat analysis:";
+						raw += formatReport(report);
+			}
+
+			System.out.println("\n[ENM Task] RAW ANSWER: \n"+raw);
+			
+			System.out.println("\n[ENM Task] ANSWER QUERY END");
+			
+			
+			String answer = super.generateAnswer(query);
+			
+			answer+="\n\n**Complete characterisation report:**\n\n"+raw;
+			
+			return answer.trim();
+
+		} catch (Exception e) {
+			System.out.println("[ENM ERROR] " + e.getMessage());
+			return "An error occurred while generating the answer for risk importance request.";
+		}
+
+	}
+	
+	public String formatReport(String report) {
+		
+		String newreport = report.replace("\"maximum_entropy_ecological_nice_model_results\":\n", "");
+		newreport = newreport.trim().replace("{", "").replace("}", "").replace(",\n", "\n").replace("_", " ");
+		return newreport;
+	}
 	
 	@Override
 	public String buildPrompt(String query, List<String> docs, String promptFile) throws Exception {

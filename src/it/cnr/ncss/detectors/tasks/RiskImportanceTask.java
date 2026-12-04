@@ -109,7 +109,7 @@ public class RiskImportanceTask extends AbstractTask {
 			return answer.trim();
 
 		} catch (Exception e) {
-			System.out.println("[CORRELATION ERROR] " + e.getMessage());
+			System.out.println("[RISK IMPORTANCE ERROR] " + e.getMessage());
 			return "An error occurred while generating the answer for risk importance request.";
 		}
 

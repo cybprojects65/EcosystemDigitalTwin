@@ -91,8 +91,8 @@ public class DigitalTwin {
 		//String query = "Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%).";
 		
 		//String query = 		"Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?";
-		String query = 		"Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.";
-		
+		//String query = 		"Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.";
+		String query = 		"what's the habitat of kingfisher?";
 				
 		DigitalTwin dt = new DigitalTwin();
 		
