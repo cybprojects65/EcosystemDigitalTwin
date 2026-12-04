@@ -1,5 +1,5 @@
-﻿"questions","answers"
-"Which environmental variables are available in the dataset?","The overall live data currently available are the following:
+﻿questions,answers
+Which environmental variables are available in the dataset?,"The overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -15,7 +15,7 @@ Average water from rain (as percentage) with respect to the average evaporation 
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
 Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which environmental variables are explicitly included in the dataset?","The overall live data currently available are the following:
+Which environmental variables are explicitly included in the dataset?,"The overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -31,7 +31,7 @@ Average water from rain (as percentage) with respect to the average evaporation 
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
 Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which environmental stressors are explicitly measured in the dataset?","The overall live data currently available are the following:
+Which environmental stressors are explicitly measured in the dataset?,"The overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -47,7 +47,7 @@ Average water from rain (as percentage) with respect to the average evaporation 
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
 Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which variables in the dataset capture the main ecological dynamics of the basin?","The overall live data currently available are the following:
+Which variables in the dataset capture the main ecological dynamics of the basin?,"The overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -62,12 +62,16 @@ Average evaporation change (as percentage) with respect to the average evaporati
 Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010: 12.5
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
-Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which aspects of ecosystem functioning are represented in the dataset?","Here are the current live data that most comply to the request:
+Percentage of the area classified as being at ecosystem risk: 8.4
+
+**Ecological context**
+
+Climate change poses a severe risk to bird biodiversity and will fundamentally alter the distribution of aquatic and terrestrial species, which will migrate toward cooler and water-richer environments. While these shifts negatively impact bird populations, the changing climate favors the habitat suitability of several insect species. These significant changes in biodiversity will result in a decline in ecosystem services. To mitigate the inevitable effects of increasing temperature and aridity, urgent interventions such as water-refuelling strategies are required. The complex interplay of environmental parameters drives these shifts in species richness, necessitating immediate management planning to address the loss of biodiversity and the degradation of ecological stability."
+Which aspects of ecosystem functioning are represented in the dataset?,"Here are the current average data that most comply to the request:
 Percentage of the area classified as being at ecosystem risk: 8.4
 Percentage of the area classified as being at low ecosystem risk: 91.6
 
-Additionally, the overall live data currently available are the following:
+Additionally, the overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -83,7 +87,7 @@ Average water from rain (as percentage) with respect to the average evaporation 
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
 Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which ecological variables are represented in the dataset?","The overall live data currently available are the following:
+Which ecological variables are represented in the dataset?,"The overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -98,12 +102,16 @@ Average evaporation change (as percentage) with respect to the average evaporati
 Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010: 12.5
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
-Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which ecological variables are available in the dataset for ecosystem assessment?","Here are the current live data that most comply to the request:
+Percentage of the area classified as being at ecosystem risk: 8.4
+
+**Ecological context**
+
+Accurate identification of species preferences requires a complete set of environmental parameters related to their subsistence. Ecological niche estimation functions as a predictive relationship between habitat suitability conditions and these specific environmental parameters. These parameters must be homogeneously defined across the analysis area at a specific spatial resolution. Effective niche modeling depends on the integration of these environmental parameters with a set of species presence locations and known habitat locations."
+Which ecological variables are available in the dataset for ecosystem assessment?,"Here are the current average data that most comply to the request:
 Percentage of the area classified as being at ecosystem risk: 8.4
 Percentage of the area classified as being at low ecosystem risk: 91.6
 
-Additionally, the overall live data currently available are the following:
+Additionally, the overall variables and related averages currently available are the following:
 ﻿Reference year (last year): 2025
 Percentage of the area where land imperviousness has changed in the past decade: 21
 Average percentage of the area covered by trees: 20.9
@@ -118,8 +126,134 @@ Average evaporation change (as percentage) with respect to the average evaporati
 Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010: 12.5
 Average species richness (number of different species present) in a 50 m geographic cell: 141
 Percentage of the area classified as being at low ecosystem risk: 91.6
-Percentage of the area classified as being at ecosystem risk: 8.4"
-"Which environmental variables are most strongly associated with biodiversity in the Massaciuccoli basin?","The environmental variables most strongly associated with biodiversity in the Massaciuccoli basin are current land use, which shows a positive correlation, followed by precipitation loss and atmospheric aridity increase, which also exhibit positive correlations. Plant productivity is also positively associated with biodiversity, while tree cover density shows a negative association. Other variables, including land imperviousness, tree cover loss, grassland presence, grassland loss, temperature increase, and land use increase, are indirectly associated through the complex variable interplay within the ecosystem.
+Percentage of the area classified as being at ecosystem risk: 8.4
+
+**Ecological context**
+
+Accurate identification of species preferences requires a complete set of environmental parameters related to species subsistence. Ecological Niche Models (ENMs) utilize these parameters, alongside species presence locations and habitat suitability data, to estimate ecological niches as predictive functions. Bayesian Networks (BNs) enhance these models by incorporating species interactions, ecosystem dynamics, and prior probability nodes to quantify uncertainty and update probabilities based on new evidence. These networks improve knowledge of species composition, spatial patterns, population dynamics, community structure, and the relationship between species distribution and ecosystem services. Habitat dissimilarity is measured using the Habitat Representativeness Score (HRS), which employs Principal Component Analysis to quantify the similarity between environmental data across different regions."
+Which environmental variables are most strongly associated with biodiversity in the Massaciuccoli basin?,"The environmental variables most strongly associated with biodiversity in the Massaciuccoli basin are current land use, which shows a positive correlation (corr. coeff.=0.26), followed by precipitation loss (corr. coeff.=0.198) and atmospheric aridity increase (corr. coeff.=0.179), both of which also show positive correlations. Additionally, plant productivity is positively associated with biodiversity (corr. coeff.=0.102). Tree cover density shows a negative correlation (corr. coeff.=-0.114).
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses severe risks to bird biodiversity in the Massaciuccoli Lake basin, even under medium greenhouse gas emission scenarios. Rising temperatures and increasing aridity will radically alter the distribution of aquatic and terrestrial species, forcing them to migrate toward cooler and water-richer areas. While these conditions favor the habitat suitability of several insect species, the overall shift in biodiversity will negatively impact the basin's ecosystem services. These environmental changes are driven by a complex combination of temperature, precipitation, and hydrological parameters. To mitigate these effects, urgent interventions such as water-refuelling strategies are required to counteract the ongoing trends of increasing temperature and aridity."
+How does land-use change affect biodiversity in the Massaciuccoli basin?,"In the Massaciuccoli basin, biodiversity is positively associated with current land use, plant productivity, atmospheric aridity increase, and precipitation loss. It is negatively associated with tree cover density. The effects of land imperviousness increase, tree cover loss, grassland presence, grassland loss, temperature increase, and land use increase are indirectly associated through the complex variable interplay within the ecosystem.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity of the Massaciuccoli Lake basin, even under medium greenhouse gas emission scenarios. By 2050, bird biodiversity will face a significant reduction, with extensive species-richness loss projected by 2100. While bird populations decline, habitat suitability for several insect species will increase in both the short and long term. Terrestrial and aquatic species will migrate toward cooler, water-richer areas, fundamentally altering their distribution within the basin. These shifts in species composition will result in a significant decline in ecosystem services, including water quality, carbon sequestration, and tourism. The basin faces a future of increasing temperature and aridity, necessitating immediate intervention through water-refuelling strategies to mitigate these environmental trends."
+How does temperature change affect biodiversity in the Massaciuccoli ecosystem?,"Temperature increase is indirectly associated through the complex variable interplay within the ecosystem.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses a severe risk to the biodiversity of the Massaciuccoli basin, threatening the ecosystem services that depend on these species. Temperatures are steadily increasing, while precipitation is becoming increasingly concentrated in mountain areas. These climatic shifts will cause a significant decline in species richness by 2050 and 2100 under both medium and high greenhouse gas emission scenarios.
+
+While the temperature and precipitation changes over the last 70 years provided some benefits to animal biodiversity, the future outlook is grim. Climate change will force aquatic and terrestrial species to migrate toward cooler, water-richer areas, while simultaneously favoring the habitat suitability of several insects. These shifts will lead to a profound degradation of biodiversity assets and a negative impact on the entire ecosystem. To prevent these ecological and economic consequences, urgent mitigation actions, such as water-refuelling strategies, must be implemented immediately to counter increasing temperature and aridity trends."
+How does evapotranspiration change affect biodiversity in the Massaciuccoli basin?,"Evapotranspiration change is not directly correlated with biodiversity in the Massaciuccoli basin; however, related climatic factors such as atmospheric aridity increase and precipitation loss show positive correlations with biodiversity, while temperature increase shows a neutral correlation.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses a severe threat to biodiversity in the Massaciuccoli Lake basin, leading to significant losses in species richness and the degradation of essential ecosystem services. While habitat suitability for certain insects will increase, birds face extensive species-richness loss by 2100. Terrestrial and aquatic species will be forced to migrate toward cooler, water-richer areas as the basin faces increasing aridity and drying trends. These environmental shifts will radically alter species composition as early as 2050, regardless of whether greenhouse gas emissions are reduced or remain high. To prevent the loss of critical ecosystem functions and protect the region's ecological and economic assets, urgent intervention is required through water-refuelling strategies and immediate mitigation of rising temperatures."
+How does tree cover affect biodiversity in the Massaciuccoli basin?,"Tree cover density has a negative correlation with biodiversity, while tree cover loss is indirectly associated through the complex variable interplay within the ecosystem.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses a severe threat to biodiversity in the Massaciuccoli Lake basin, even under medium greenhouse gas emission scenarios. Increasing temperatures and aridity will cause a significant loss in bird species richness by 2100, with intense changes occurring as early as 2050. Aquatic and terrestrial species will be forced to migrate toward cooler, water-richer areas to survive. While these conditions favor the habitat suitability of certain insect groups, the overall shift in species composition will negatively impact ecosystem services. The basin faces a future of drying conditions, with heavy precipitation becoming increasingly confined to mountain areas. Urgent intervention is required today, specifically through water-refuelling strategies, to mitigate these escalating environmental trends."
+Does temperature directly cause biodiversity loss in the basin?,"Temperature increase is indirectly associated through the complex variable interplay within the ecosystem, as it shows a neutral correlation with biodiversity.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses a severe threat to biodiversity, causing a significant loss in species richness across the basin. Rising temperatures and increasing aridity will force aquatic and terrestrial species to migrate toward cooler, water-rich mountain areas. By 2100, high-temperature cells will saturate the basin, reaching altitudes as high as 300–400 meters. Birds face the most extensive species-richness loss, with intense changes occurring as early as 2050. While habitat suitability for certain insects will increase, the overall drying of the basin will negatively alter species composition and degrade ecosystem services. Even moderate greenhouse gas emission scenarios are insufficient to prevent these ecological shifts, necessitating immediate water-refuelling strategies to mitigate the impacts of increasing heat and aridity."
+Does tree cover alone control biodiversity?,"Tree cover density has a negative correlation with biodiversity, while tree cover loss is indirectly associated through the complex variable interplay within the ecosystem.
 
 **Numerical details**
 
@@ -135,7 +269,27 @@ Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
 Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
 Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
 Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)"
-"How does land-use change affect biodiversity in the Massaciuccoli basin?","Current land use is positively correlated with biodiversity in the Massaciuccoli basin. Land use increase, land imperviousness increase, tree cover loss, grassland presence, and grassland loss are indirectly associated through the complex variable interplay within the ecosystem. Tree cover density has a negative correlation with biodiversity. The contextual ecological information notes that land use and land cover changes were not included in the modeling of the depicted scenarios for the basin.
+Does precipitation directly cause biodiversity loss?,"Precipitation loss is positively correlated with biodiversity.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses severe risks to the biodiversity and ecosystem services of the Massaciuccoli basin. Increasing temperatures and aridity will cause a significant shift in species composition, with birds facing extensive species-richness loss by 2050 and 2100. While these conditions favor the proliferation of certain insect species, the overall drying of the basin—driven by heavy precipitation becoming confined to mountain areas—negatively impacts the ecosystem. Even moderate greenhouse gas emission scenarios are insufficient to prevent these changes. These environmental shifts will result in profound ecological and economic consequences, necessitating immediate policy interventions, such as water-refuelling and drainage mitigation strategies, to preserve the basin's biodiversity and essential ecosystem services."
+Which environmental variable contributes most to biodiversity change?,"Current land use contributes most to biodiversity change with a positive correlation (corr. coeff.=0.26).
 
 **Numerical details**
 
@@ -151,7 +305,119 @@ Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
 Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
 Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
 Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)"
-"How does temperature change affect biodiversity in the Massaciuccoli ecosystem?","Temperature increase and biodiversity are indirectly associated through the complex variable interplay within the ecosystem. Contextual ecological information indicates a constant increase in temperature from the past to the future, and suggests that temperature and precipitation changes over the last 70 years might have benefited animal biodiversity.
+What factors drive changes in vegetation productivity?,"Changes in vegetation productivity are driven by positive correlations with tree cover density, grassland presence, precipitation loss, and biodiversity. Other factors, including land imperviousness, tree cover loss, grassland loss, current land use, temperature increase, atmospheric aridity increase, and land use increase, are indirectly associated through the complex variable interplay within the ecosystem.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Plant productivity : neutral (corr. coeff.=-0.028)
+Tree cover density -> Plant productivity : positive (corr. coeff.=0.214)
+Tree cover loss -> Plant productivity : neutral (corr. coeff.=-0.036)
+Grassland presence -> Plant productivity : positive (corr. coeff.=0.187)
+Grassland loss -> Plant productivity : neutral (corr. coeff.=0.008)
+Current land use -> Plant productivity : neutral (corr. coeff.=0.023)
+Temperature increase -> Plant productivity : neutral (corr. coeff.=0.003)
+Atmospheric aridity increase -> Plant productivity : neutral (corr. coeff.=0.088)
+Precipitation loss -> Plant productivity : positive (corr. coeff.=0.13)
+Biodiversity -> Plant productivity : positive (corr. coeff.=0.102)
+Land use increase -> Plant productivity : neutral (corr. coeff.=-0.02)"
+Which environmental variables are most strongly associated with evapotranspiration change?,"The variables most strongly associated with atmospheric aridity (which relates to evapotranspiration change) are precipitation loss, which shows a very strongly positive correlation (corr. coeff.=0.919), and temperature increase, which shows a very strongly negative correlation (corr. coeff.=-0.73). Additionally, current land use shows a positive correlation (corr. coeff.=0.24), while tree cover density (corr. coeff.=0.218) and biodiversity (corr. coeff.=0.179) also exhibit positive correlations.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Atmospheric aridity increase : neutral (corr. coeff.=-0.039)
+Tree cover density -> Atmospheric aridity increase : positive (corr. coeff.=0.218)
+Tree cover loss -> Atmospheric aridity increase : neutral (corr. coeff.=0.039)
+Grassland presence -> Atmospheric aridity increase : neutral (corr. coeff.=-0.1)
+Grassland loss -> Atmospheric aridity increase : neutral (corr. coeff.=0.028)
+Current land use -> Atmospheric aridity increase : positive (corr. coeff.=0.24)
+Plant productivity -> Atmospheric aridity increase : neutral (corr. coeff.=0.088)
+Temperature increase -> Atmospheric aridity increase : very strongly negative (corr. coeff.=-0.73)
+Precipitation loss -> Atmospheric aridity increase : very strongly positive (corr. coeff.=0.919)
+Biodiversity -> Atmospheric aridity increase : positive (corr. coeff.=0.179)
+Land use increase -> Atmospheric aridity increase : neutral (corr. coeff.=-0.017)"
+Which environmental variables are most strongly associated with precipitation change in the basin?,"Atmospheric aridity increase is very strongly positively associated with precipitation loss, while temperature increase is moderately negatively associated with precipitation loss. Additionally, biodiversity, plant productivity, and current land use show positive associations with precipitation loss.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Precipitation loss : neutral (corr. coeff.=-0.037)
+Tree cover density -> Precipitation loss : neutral (corr. coeff.=0.072)
+Tree cover loss -> Precipitation loss : neutral (corr. coeff.=0.025)
+Grassland presence -> Precipitation loss : neutral (corr. coeff.=-0.024)
+Grassland loss -> Precipitation loss : neutral (corr. coeff.=0.056)
+Current land use -> Precipitation loss : positive (corr. coeff.=0.16)
+Plant productivity -> Precipitation loss : positive (corr. coeff.=0.13)
+Temperature increase -> Precipitation loss : moderately negative (corr. coeff.=-0.416)
+Atmospheric aridity increase -> Precipitation loss : very strongly positive (corr. coeff.=0.919)
+Biodiversity -> Precipitation loss : positive (corr. coeff.=0.198)
+Land use increase -> Precipitation loss : neutral (corr. coeff.=-0.009)
+
+**Ecological context**
+
+Surface water chemistry is highly heterogeneous across both time and space. Electrical conductivity increases during the driest and warmest seasons due to low water levels and high evaporation, while it decreases during wetter, cooler periods. Hydrochemical facies transition from Ca-HCO3 to Ca-SO4 and Na-Cl when moving from the southeastern sector toward the lake, specifically shifting to Na-Cl during the hottest and driest months. In contrast, groundwater remains temporally homogeneous, confirming that surface water is influenced by multiple sources and diverse hydrochemical processes. Rock weathering, evaporation/precipitation, and seawater mixing are the primary processes controlling water chemistry."
+How does precipitation affect species richness?,"Precipitation loss is positively correlated with biodiversity.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Climate change poses a severe risk to the biodiversity and ecosystem services of the Massaciuccoli basin. Rising temperatures and increasing aridity will cause a significant shift in species composition by 2050, with even moderate greenhouse gas emission scenarios failing to prevent these changes. Birds will suffer the most extensive loss of species richness by 2100. While the basin will dry out and precipitation will become increasingly confined to mountain areas, habitat suitability for certain insect groups will increase. These environmental shifts will force aquatic and terrestrial species to migrate toward cooler, water-richer areas. The degradation of biodiversity assets and the resulting loss of ecological and economic services necessitate immediate policy interventions, such as water-refuelling and drainage mitigation strategies, to counteract the accelerating trends of temperature increase and aridity."
+What factors drive tree cover dynamics in the basin?,"The factors associated with tree cover loss in the basin, including land imperviousness, tree cover density, grassland presence, grassland loss, current land use, plant productivity, temperature increase, atmospheric aridity increase, precipitation loss, biodiversity, and land use increase, are indirectly associated through the complex variable interplay within the ecosystem.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Tree cover loss : neutral (corr. coeff.=-0.004)
+Tree cover density -> Tree cover loss : neutral (corr. coeff.=-0.027)
+Grassland presence -> Tree cover loss : neutral (corr. coeff.=-0.006)
+Grassland loss -> Tree cover loss : neutral (corr. coeff.=-0.023)
+Current land use -> Tree cover loss : neutral (corr. coeff.=0.033)
+Plant productivity -> Tree cover loss : neutral (corr. coeff.=-0.036)
+Temperature increase -> Tree cover loss : neutral (corr. coeff.=-0.047)
+Atmospheric aridity increase -> Tree cover loss : neutral (corr. coeff.=0.039)
+Precipitation loss -> Tree cover loss : neutral (corr. coeff.=0.025)
+Biodiversity -> Tree cover loss : neutral (corr. coeff.=0.009)
+Land use increase -> Tree cover loss : neutral (corr. coeff.=-0.002)"
+What factors drive biodiversity patterns in the lake ecosystem?,"Biodiversity patterns in the lake ecosystem are driven by several factors, including a positive correlation with current land use, plant productivity, atmospheric aridity increase, and precipitation loss. Additionally, there is a negative correlation between biodiversity and tree cover density. Other factors, such as land imperviousness, tree cover loss, grassland presence, grassland loss, temperature increase, and land use increase, are indirectly associated through the complex variable interplay within the ecosystem.
+
+**Numerical details**
+
+Report of the correlations between pertinent variables:
+Land imperviousness increase -> Biodiversity : neutral (corr. coeff.=-0.012)
+Tree cover density -> Biodiversity : negative (corr. coeff.=-0.114)
+Tree cover loss -> Biodiversity : neutral (corr. coeff.=0.009)
+Grassland presence -> Biodiversity : neutral (corr. coeff.=0.012)
+Grassland loss -> Biodiversity : neutral (corr. coeff.=0.054)
+Current land use -> Biodiversity : positive (corr. coeff.=0.26)
+Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
+Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
+Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
+Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
+
+**Ecological context**
+
+Productivity and respiration are the primary controls on water-column $\delta^{13}C_{DIC}$ values. Increased productivity raises $\delta^{13}C_{DIC}$, while increased respiration lowers it. These values are directly linked to Total Phosphorus (TP) and dissolved organic carbon (DOC). High DOC concentrations correlate with lighter $\delta^{13}C_{DIC}$, confirming the dominance of organic matter decomposition.
+
+Biogeochemical processes dictate the chemical features of lake waters and dissolved gases. Decomposition at the lake bottom creates a chemocline that separates anoxic, ammonia-rich waters from shallower levels. Bottom waters contain $^{12}C$-enriched TDIC due to decomposition and methanogenesis, while shallow waters exhibit $^{13}C$-enrichment driven by photosynthesis and atmospheric exchange. The carbon cycle follows a seasonal pattern where summer months produce the highest pH and lowest $pCO_2$ levels.
+
+The Massaciuccoli Lake basin is a degraded environment characterized by a shift from a submerged macrophyte system to a phytoplankton-dominant system, resulting in a loss of water transparency and habitat quality. The lake's water chemistry is heavily influenced by anthropogenic inputs from surrounding agriculture, industrial production, and the discharge of effluents from two active water-depuration plants. In the palustrine areas, ammonia concentrations are significantly higher than in the lake due to the reducing characteristics of the marshy environment."
+How does tree cover affect species richness?,"Tree cover density has a negative correlation with biodiversity, while tree cover loss is indirectly associated through the complex variable interplay within the ecosystem.
 
 **Numerical details**
 
@@ -167,12 +433,7 @@ Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
 Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
 Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
 Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)"
-"How does evapotranspiration change affect biodiversity in the Massaciuccoli basin?","Based on the digital-twin data, evapotranspiration is identified as one of the key environmental parameters that has a high influence on the distribution of most animal species within the Massaciuccoli Lake basin. 
-
-The research suggests that climate change-induced trends—specifically increasing temperature and aridity—are expected to lead to the ""drying of most of the basin."" This drying effect is predicted to negatively impact species composition, posing severe risks to biodiversity. Specifically, the model predicts that birds will be the most impacted group, facing extensive species-richness loss by the year 2100. In contrast, the habitat suitability for certain insect groups is expected to increase under these changing conditions.
-
-It is important to note that the model does not identify evapotranspiration as a single primary driver of these changes; rather, the results indicate that a complex combination of parameters (including evapotranspiration, water surplus, conductivity, temperature, and precipitation) collectively influences the species-richness and distribution patterns in the basin."
-"How does tree cover affect biodiversity in the Massaciuccoli basin?","Tree cover density has a negative correlation with biodiversity, while tree cover loss is indirectly associated through the complex variable interplay within the ecosystem.
+How does evapotranspiration affect biodiversity?,"Evapotranspiration is indirectly associated through the complex variable interplay within the ecosystem, as evidenced by the neutral correlations between atmospheric aridity increase, precipitation loss, and biodiversity.
 
 **Numerical details**
 
@@ -187,10 +448,1625 @@ Plant productivity -> Biodiversity : positive (corr. coeff.=0.102)
 Temperature increase -> Biodiversity : neutral (corr. coeff.=-0.043)
 Atmospheric aridity increase -> Biodiversity : positive (corr. coeff.=0.179)
 Precipitation loss -> Biodiversity : positive (corr. coeff.=0.198)
-Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)"
-"Does temperature directly cause biodiversity loss in the basin?","Temperature and biodiversity are indirectly associated through the complex variable interplay within the ecosystem. Climate change, including increasing temperature and aridity trends, poses severe risks to birds' biodiversity and will significantly change the basin's biodiversity, likely having a negative impact on ecosystem services. These changes will cause aquatic and terrestrial species to search for cooler and water-richer areas, while favoring habitat suitability for several insects.
+Land use increase -> Biodiversity : neutral (corr. coeff.=-0.021)
 
-**Numerical details**
+**Ecological context**
 
-Report of the correlations between pertinent variables:
-Land imperviousne
+Climate change poses a severe threat to biodiversity in the Massaciuccoli basin, even under medium greenhouse gas emission scenarios. Rising temperatures and increasing aridity will force aquatic and terrestrial species to migrate toward cooler, water-richer areas, while simultaneously favoring the expansion of certain insect habitats. These shifts will cause a significant decline in species richness and a fundamental change in species composition by 2050, leading to a degradation of vital ecosystem services and resulting in severe ecological and economic consequences. To prevent these impacts, urgent intervention is required to implement water-refuelling and drainage strategies to mitigate the effects of a warming and drying climate."
+Which environmental variables contribute most to ecosystem risk under changing climatic conditions?,"The environmental variables that contribute most to ecosystem risk, characterized by averagely high values in high-risk areas, include plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+How does precipitation change affect ecosystem risk in the Massaciuccoli basin?,"Precipitation loss is indirectly associated with ecosystem risk in the Massaciuccoli basin through its complex interplay with other variables within the ecosystem.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Rising temperatures and increasing aridity will cause a significant shift in species composition, with aquatic and terrestrial species forced to migrate toward cooler, water-rich areas. Birds face the most severe impact, experiencing an extensive loss in species richness by 2100. While certain insect groups will see increased habitat suitability, these gains do not offset the broader ecological degradation. Even under moderate emission scenarios, these environmental shifts are inevitable and will trigger negative ecological and economic consequences as early as 2050. Urgent intervention is required to implement water-refuelling and drainage mitigation strategies to counteract the drying of the basin and preserve remaining biodiversity assets."
+Does precipitation directly determine ecosystem risk?,"Precipitation loss only indirectly characterises ecosystem risk through its complex interplay with other variables, as it has average values in the high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Does biodiversity alone determine ecosystem risk?,"No, biodiversity alone does not determine ecosystem risk. While biodiversity is a variable that characterizes ecosystem risk due to its averagely high values in high-risk areas, it is part of a broader set of factors. Other characterising variables include plant productivity, grassland presence, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss. Additionally, variables such as tree cover density, current land use, atmospheric aridity increase, and precipitation loss indirectly characterize ecosystem risk through their complex interplay with these other variables.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Does biodiversity directly determine ecosystem risk?,"Biodiversity is a variable that characterises ecosystem risk because it has averagely high values in the high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Does temperature alone control ecosystem risk?,"No, temperature increase does not alone control ecosystem risk. While temperature increase is a variable that characterises ecosystem risk due to its high average values in high-risk areas, it functions alongside several other characterising variables, such as plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?,"The environmental pressures most relevant for ecosystem risk in the Massaciuccoli basin are characterized by high values in plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?,"Lower ecosystem risk in the Massaciuccoli basin is associated with lower values of plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?,"The environmental variables that contribute most to ecosystem risk in the Massaciuccoli basin are characterized by averagely high values in high-risk areas. These include plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+How does biodiversity influence ecosystem risk in the Massaciuccoli basin?,"Biodiversity is a variable that characterises ecosystem risk in the Massaciuccoli basin because it has averagely high values in the high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Climate change poses a severe threat to biodiversity in the Massaciuccoli Lake basin, even under medium greenhouse gas emission scenarios. Rising temperatures and increasing aridity will force aquatic and terrestrial species to migrate toward cooler, water-richer areas, while simultaneously creating favorable habitats for several insect species. These shifts will significantly alter the basin's species composition and lead to a substantial decline in essential ecosystem services. By 2050, these changes will trigger significant ecological and economic consequences. To prevent the degradation of biodiversity assets and the loss of ecosystem functions, urgent interventions are required, specifically through water-refuelling strategies and proactive management to mitigate increasing aridity."
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?,"Lower ecosystem risk in the Massaciuccoli basin is associated with lower values of plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+What factors drive ecosystem risk?,"Ecosystem risk is driven by high values in plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss. Additionally, tree cover density, current land use, atmospheric aridity increase, and precipitation loss indirectly characterize ecosystem risk through their complex interplay with these primary variables.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+What are the three environmental variables that most influence ecosystem risk?,"The variables that most influence ecosystem risk in the analyzed area are plant productivity, grassland presence, and biodiversity.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Which climate-related variable has the strongest impact on ecosystem risk?,"The climate-related variable that characterises ecosystem risk due to its averagely high values in high-risk areas is temperature increase.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+How does tree cover influence ecosystem risk?,"Tree cover loss is a variable that characterizes ecosystem risk because it has averagely high values in high-risk areas. Additionally, tree cover density is indirectly associated with ecosystem risk through its complex interplay with other variables.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+How does temperature affect ecosystem risk in the lake basin?,"Temperature increase is a variable that characterizes ecosystem risk in the lake basin because it has averagely high values in the high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Human settlement, tourism, and mechanical land reclamation in the Massaciuccoli territory cause a gradual deterioration of water quality. The influx of nutrients (N, P, C) has transformed the lake from a clear-water system with complex trophic nets and submerged macrophytes into a degraded state characterized by algal blooms and simplified trophic nets, resulting in a significant loss of biodiversity.
+
+The basin experiences a Mediterranean humid climate with an average winter temperature of 7 °C and a summer average of 22 °C. Annual rainfall of 800 mm peaks in autumn and winter, coinciding with maximum lake water levels. Unlike the shallow, well-mixed Massaciuccoli lake, the deeper sandpits develop distinct seasonal thermal stratification. During summer, a warm surface layer (epilimnion) forms over cooler deep waters (hypolimnion), separated by a metalimnion. In winter, the surface cools while the depths remain constant. In autumn, the entire water column reaches a uniform temperature, and in spring, warming surface waters can trigger lake circulation. Current safeguard initiatives are insufficient and too slow to counteract the rapid environmental changes occurring in the basin."
+How does evapotranspiration affect ecosystem risk?,"The available assessment is insufficient for that specific point, as evapotranspiration is not listed among the variables characterizing ecosystem risk.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+How does precipitation affect ecosystem risk?,"Precipitation loss is indirectly associated with ecosystem risk through its complex interplay with other variables within the ecosystem.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+Which environmental variables should be prioritized to reduce ecosystem risk under climate change?,"To reduce ecosystem risk, the following variables should be prioritized as they have averagely high values in high-risk areas: plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+Which variables are most important for ecosystem health?,"The variables that most directly characterize ecosystem risk in the analyzed area are plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss. These variables are identified as most important because they have averagely high values in high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+How does biodiversity affect ecosystem stability?,"Biodiversity is identified as a variable that characterizes ecosystem risk because it has averagely high values in high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+How does tree cover affect ecosystem stability?,"Tree cover loss is identified as a variable that characterizes ecosystem risk because it has averagely high values in high-risk areas. Additionally, tree cover density is indirectly associated with ecosystem risk through its complex interplay with other variables in the ecosystem.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+How does biodiversity affect ecosystem resilience?,"Biodiversity is identified as a variable that characterizes ecosystem risk because it has averagely high values in high-risk areas.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?,"The environmental stressors most relevant for ecosystem assessment, as they have averagely high values in high-risk areas, include plant productivity, grassland presence, biodiversity, land imperviousness increase, land use increase, grassland loss, temperature increase, and tree cover loss.
+
+**Complete characterisation report:**
+
+Report of the variables characterising ecosystem risk in the analysed area:
+
+Variables that characterise ecosystem risk because they have averagely high values in the high-risk areas:
+plant productivity
+grassland presence
+biodiversity
+land imperviousness increase
+land use increase
+grassland loss
+temperature increase
+tree cover loss
+
+Variables that only indirectly characterise ecosystem risk through their complex interplay with the other variables because they have average values in the high-risk areas:
+tree cover density
+current land use
+atmospheric aridity increase
+precipitation loss"
+"Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.","The scenario involving a temperature increase (applied relative change: +0.5), precipitation loss (applied relative change: +0.5), and lower biodiversity (applied relative change: -0.5) would result in an overall ecosystem risk decrease (-100.0%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied relative change: +0.5); Precipitation loss (applied relative change: +0.5); Biodiversity (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: -100.0%
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Rising temperatures and increasing aridity will cause a significant shift in species composition, with the most drastic impacts occurring by 2050 and 2100. Birds face the most extensive losses in species richness, while aquatic and terrestrial species will be forced to migrate toward cooler, water-rich areas. Conversely, habitat suitability for certain insect groups will increase.
+
+The basin will experience a constant increase in temperature, with high-temperature zones eventually saturating the entire area by 2100. Precipitation will become increasingly concentrated in mountain regions, leading to the drying of most of the basin. These environmental shifts will trigger profound ecological and economic consequences. Immediate policy actions, including water-refuelling and drainage mitigation strategies, are required to counteract these trends and preserve the basin's fragile ecosystem."
+"Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation","The scenario involving tree cover loss (applied relative change: +0.5), biodiversity loss (applied relative change: -0.5), and precipitation loss (applied relative change: +0.5) would result in an overall ecosystem risk decrease (-99.8%).
+
+**Technical details**
+
+Interpretation of the scenario: Tree cover loss (applied relative change: +0.5); Biodiversity (applied relative change: -0.5); Precipitation loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: -99.8%
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. The basin faces a significant shift in species composition by 2050, leading to profound ecological and economic consequences. While habitat suitability has improved since 1950 due to conservation efforts, increasing temperatures and aridity will drive species to migrate toward cooler, water-rich areas. Birds will suffer the most extensive losses in species richness by 2100, even under medium emission scenarios. Conversely, habitat suitability for certain insect groups will increase. These environmental shifts will degrade biodiversity assets and compromise the basin's ecosystem services. Immediate policy intervention is required to mitigate these risks through urgent actions, such as water-refuelling and drainage strategies, to preserve the fragile wetland ecosystem."
+How could increasing temperature affect the Massaciuccoli lake ecosystem?,"Increasing the temperature (applied relative change: +0.5) would result in an overall ecosystem risk increase (+68.7%) for the Massaciuccoli lake ecosystem.
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Human settlement, tourism, and mechanical reclamation in the Massaciuccoli territory cause a gradual deterioration of water quality. The influx of nutrients (N, P, C) has transformed the lake from a clear-water system with complex trophic nets and submerged macrophytes into a system dominated by algal blooms and simplified trophic nets, resulting in a significant loss of biodiversity.
+
+The lake operates under a Mediterranean humid climate, with rainfall peaking in autumn and winter. While the shallow Massaciuccoli lake remains well-mixed year-round, the deeper sandpits (San Rocchino, Incrociata, and Sisa) undergo seasonal thermal stratification. In summer, a warm surface layer (epilimnion) forms over cooler deep waters (hypolimnion), while winter reverses this pattern. Springtime serves as a transition period where warming surface waters can break down stratification and initiate lake circulation.
+
+Biogeochemical processes are driven by seasonal cycles. Summer months experience the most intense primary production, characterized by the highest pH values, lowest $pCO_2$ concentrations, and maximum calcite supersaturation. Conversely, the marshy environment maintains higher ammonia concentrations than the open lake, with concentrations in channels increasing by an order of magnitude in autumn.
+
+Methane ($CH_4$) diffusive fluxes are accelerated by high summer temperatures, which increase production rates from sediments. In winter, stagnant waters sheltered by riparian reeds hinder mixing and oxygenation, leading to higher methane values and lower oxygen content. Isotopic analysis confirms that seasonal changes in water chemistry are primarily driven by atmospheric exchange and evaporation rather than significant changes in chloride mass. The system has transitioned from an oligotrophic, slightly brackish state to a degraded wetland dominated by phytoplankton."
+How could reduced precipitation affect ecological conditions in the Massaciuccoli basin?,"The scenario of precipitation loss in the Massaciuccoli basin would result in an overall ecosystem risk decrease (-1.3%).
+
+**Technical details**
+
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: -1.3%
+
+**Ecological context**
+
+Climate change poses a severe risk to the biodiversity of the Massaciuccoli basin, leading to significant alterations in species composition and the degradation of essential ecosystem services. The basin faces a future of increasing aridity and rising temperatures, with heavy precipitation becoming increasingly confined to mountain areas. These conditions will cause an extensive loss of bird species-richness by 2100, with intense changes occurring as early as 2050. While habitat suitability for certain insect groups will increase in both the short and long term, these gains do not offset the broader ecological decline, and specific endemic or endangered species face a high risk of extinction.
+
+Aquatic and terrestrial species will migrate toward cooler, water-richer areas, radically shifting their distribution across the basin. The hydrochemical profile of the surface water is characterized by high heterogeneity, influenced by rock weathering, evaporation, and seawater mixing, with a shift toward Na-Cl facies during the hottest and driest seasons. Because these environmental shifts threaten the stability of the ecosystem, urgent intervention is required. Mitigation strategies, such as water-refuelling and drainage management, are necessary to counteract the increasing temperature and aridity trends to preserve the basin's ecological functions."
+How does ecosystem risk change when grassland cover decreases by 50%?,"The scenario would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Grassland presence (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: 0"
+What is the ecosystem risk if tree cover increases by 70% across the basin?,"The available information is insufficient to provide a direct answer to the request because the simulation result interprets the user's request as a tree cover loss (applied relative change: -0.7) rather than an increase.
+
+**Technical details**
+
+Interpretation of the scenario: Tree cover loss (applied relative change: -0.7); 
+Estimated variation in the ecosystem risk: -0.1%
+
+**Ecological context**
+
+Climate change will cause the basin to dry significantly, confining heavy precipitation to mountain areas and fundamentally altering species composition. Even moderate emission reductions are insufficient to prevent these environmental shifts. Birds face the most severe impact, with a massive loss in species richness by 2100, while intense changes will occur as early as 2050. Aquatic and terrestrial species will be forced to migrate toward cooler, water-rich areas. Conversely, habitat suitability for specific insect groups will increase in both the short and long term. These biodiversity shifts will degrade ecosystem services, necessitating immediate intervention through water-refuelling strategies to mitigate rising temperatures and aridity."
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?,"The scenario would result in overall ecosystem risk increase (+69.5%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: +3.0); Precipitation loss (applied relative change: +0.2); 
+Estimated variation in the ecosystem risk: +69.5%
+
+**Ecological context**
+
+Climate change poses severe risks to the biodiversity and ecosystem services of the Massaciuccoli basin. Temperatures will constantly increase, with high-temperature cells expanding to saturate the entire basin by 2100, reaching altitudes as high as 300–400 meters. By 2050, the extent of high temperatures will increase by up to 33%, leading to a significant shift in species composition that will negatively impact the entire ecosystem. These changes will result in severe ecological and economic consequences. Immediate policy action is required to mitigate these risks through water drainage and refuelling strategies to prevent the degradation of biodiversity assets and essential ecosystem services."
+What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?,"The scenario would result in overall ecosystem risk decrease (-23.9%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: -1.0); Precipitation loss (applied relative change: +0.15); 
+Estimated variation in the ecosystem risk: -23.9%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+What is the ecosystem risk if evapotranspiration increases substantially?,"The scenario of a substantial increase in evapotranspiration (interpreted as an atmospheric aridity increase) would result in an overall ecosystem risk decrease (-2.0%).
+
+**Technical details**
+
+Interpretation of the scenario: Atmospheric aridity increase (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: -2.0%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+What is the ecosystem risk if evapotranspiration increases by 25%?,"The scenario of an atmospheric aridity increase (applied relative change: +0.25) would result in overall ecosystem risk decrease (-2.2%).
+
+**Technical details**
+
+Interpretation of the scenario: Atmospheric aridity increase (applied relative change: +0.25); 
+Estimated variation in the ecosystem risk: -2.2%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+What is the ecosystem risk if tree cover decreases substantially?,"The scenario of tree cover loss would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Tree cover loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: 0"
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?,"The scenario would result in overall ecosystem risk increase (+68.7%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: +3.0); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+What happens to ecosystem risk when precipitation changes from 0% to -20%?,"The scenario would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.2); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?,"The scenario would result in an overall ecosystem risk decrease (-99.1%).
+
+**Technical details**
+
+Interpretation of the scenario: Biodiversity (applied relative change: -0.3); 
+Estimated variation in the ecosystem risk: -99.1%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+What happens to ecosystem risk when tree cover increases from 30% to 70%?,"The scenario would result in overall ecosystem risk decrease (-0.1%).
+
+**Technical details**
+
+Interpretation of the scenario: Tree cover loss (applied relative change: -1.333333); 
+Estimated variation in the ecosystem risk: -0.1%"
+What happens to ecosystem risk when evapotranspiration increases by 25%?,"The scenario of an atmospheric aridity increase (applied relative change: +0.25) would result in an overall ecosystem risk decrease (-2.2%).
+
+**Technical details**
+
+Interpretation of the scenario: Atmospheric aridity increase (applied relative change: +0.25); 
+Estimated variation in the ecosystem risk: -2.2%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+How does ecosystem risk change when temperature increases by 1°C?,"The scenario would result in overall ecosystem risk increase (+68.7%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: +1.0); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+How does ecosystem risk change when temperature increases by 2°C?,"The scenario would result in overall ecosystem risk increase (+68.7%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: +2.0); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
+How does ecosystem risk change when precipitation decreases by 10%?,"The scenario would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.1); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Significant shifts in species composition will occur by 2050, leading to profound ecological and economic consequences. The basin faces a future of increasing aridity, with heavy precipitation becoming restricted to mountain areas, which will fundamentally degrade the habitat for most species. Birds will suffer the most extensive losses in species-richness by 2100. While certain insect groups will see increased habitat suitability, these gains do not offset the risk of extinction for endemic and endangered species. Even reduced emission scenarios are insufficient to prevent these environmental declines, necessitating immediate mitigation strategies such as water drainage and refuelling to protect the basin's remaining biodiversity."
+How does ecosystem risk change when precipitation decreases by 30%?,"The scenario would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.3); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Significant shifts in species composition will occur by 2050, leading to profound ecological and economic consequences. The basin faces a future of increasing aridity, with heavy precipitation becoming restricted to mountain areas, which will fundamentally degrade the habitat for most species. Birds will suffer the most extensive losses in species-richness by 2100. While certain insect groups will see increased habitat suitability, these gains do not offset the risk of extinction for endemic and endangered species. Even reduced emission scenarios are insufficient to prevent these environmental declines, necessitating immediate mitigation strategies such as water drainage and refuelling to protect the basin's remaining biodiversity."
+How does ecosystem risk change when biodiversity decreases by 10%?,"The scenario would result in an overall ecosystem risk decrease (-43.2%).
+
+**Technical details**
+
+Interpretation of the scenario: Biodiversity (applied relative change: -0.1); 
+Estimated variation in the ecosystem risk: -43.2%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+How does ecosystem risk change when biodiversity decreases by 50%?,"The scenario where biodiversity decreases by 50% would result in an overall ecosystem risk decrease (-99.3%).
+
+**Technical details**
+
+Interpretation of the scenario: Biodiversity (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: -99.3%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and threatens the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+How does ecosystem risk change when tree cover decreases by 20%?,"The scenario would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Tree cover loss (applied relative change: +0.2); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and threatens the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+How does ecosystem risk change when tree cover increases by 20%?,"The scenario would result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+Interpretation of the scenario: Tree cover loss (applied relative change: -0.2); 
+Estimated variation in the ecosystem risk: 0"
+What is the ecosystem risk if biodiversity declines by 30%?,"The scenario of a 30% decline in biodiversity (applied relative change: -0.3) would result in an overall ecosystem risk decrease (-99.1%).
+
+**Technical details**
+
+Interpretation of the scenario: Biodiversity (applied relative change: -0.3); 
+Estimated variation in the ecosystem risk: -99.1%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and threatens the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+Assess ecosystem risk under a scenario with increased temperature and reduced tree cover,"The scenario involving a temperature increase (applied relative change: +0.5) and tree cover loss (applied relative change: +0.5) would result in an overall ecosystem risk increase (+68.7%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied relative change: +0.5); Tree cover loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and threatens the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling mitigation to prevent the degradation of biodiversity assets and ecosystem services."
+What is the ecosystem risk if temperature increases by 3°C but tree cover also increases significantly?,"The scenario would result in overall ecosystem risk increase (+68.7%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: +3.0); Tree cover loss (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Annual temperatures in the Massaciuccoli basin are on a constant upward trajectory. By 2100, high-temperature cells will saturate the entire basin under RCP4.5 and RCP8.5 scenarios, reaching altitudes as high as 300–400 m. Between 2016 and 2050, the extent of high temperatures will increase by 28.5% to 33%, eventually reaching total basin saturation by 2100. While mountain areas will maintain lower temperatures through 2100, the overall expansion of high-temperature zones is inevitable.
+
+Climate change poses severe risks to the vulnerability of species within the basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in negative ecological and economic consequences. These environmental shifts necessitate immediate policy actions to mitigate risks and prevent the degradation of biodiversity assets and ecosystem services."
+"What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?","The scenario would result in overall ecosystem risk increase (+70.4%).
+
+**Technical details**
+
+Interpretation of the scenario: Temperature increase (applied absolute change: +2.0); Precipitation loss (applied relative change: +0.1); Tree cover loss (applied relative change: +0.2); 
+Estimated variation in the ecosystem risk: +70.4%
+
+**Ecological context**
+
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Rising temperatures will saturate the basin by 2100, reaching altitudes as high as 300–400 meters, while increasing aridity and the drying of the basin will fundamentally alter species composition. Birds face the most significant impact, with extensive species-richness loss occurring by 2100, while aquatic and terrestrial species will be forced to migrate toward cooler, water-richer areas. Although habitat suitability for certain insect groups will increase, the overall degradation of biodiversity assets will result in significant ecological and economic consequences. Even moderate emission reductions are insufficient to prevent these changes. Immediate policy interventions, including water-refuelling and drainage mitigation strategies, are required to counteract these escalating temperature and aridity trends."
+What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?,"The scenario would result in overall ecosystem risk decrease (-86.6%).
+
+**Technical details**
+
+Interpretation of the scenario: Biodiversity (applied relative change: -0.2); Grassland presence (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: -86.6%
+
+**Ecological context**
+
+Climate change poses a severe threat to the Massaciuccoli basin, endangering its biodiversity and the essential ecosystem services it provides, including water quality, food supply, carbon sequestration, and tourism. By 2050, a significant shift in species composition will occur, characterized by a severe reduction in bird biodiversity and the proliferation of specific insect species. These ecological shifts will trigger substantial economic and environmental consequences for the entire basin. To prevent the degradation of these biodiversity assets, policy-making authorities must implement immediate mitigation strategies, such as water drainage and refuelling, to protect the ecosystem from irreversible damage."
+Compare a scenario with lower biodiversity against a scenario with increased temperature in terms of ecosystem risk.,"A scenario with lower biodiversity would result in an overall ecosystem risk decrease (-99.3%), while a scenario with increased temperature would result in an overall ecosystem risk increase (+68.7%). 
+
+Comparing the two, the scenario with increased temperature is worse for the ecosystem status, and the scenario with lower biodiversity is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Biodiversity (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: -99.3%
+
+**Scenario B**:
+Interpretation of the scenario: Temperature increase (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Climate change poses a severe risk to the biodiversity and ecosystem services of the Massaciuccoli basin. Temperatures will constantly increase, with high-temperature cells saturating the basin by 2100 and reaching altitudes as high as 300–400 m. Concurrently, the basin will experience a drying trend as heavy precipitation becomes increasingly confined to mountain areas.
+
+These climatic shifts will cause a significant contraction and substantial decrease in species richness. Birds will suffer the most extensive losses, facing a drastic decline in species richness by 2100. While some insect groups will see increased habitat suitability, the overall ecosystem will face negative ecological and economic consequences due to significant species-composition changes as early as 2050. Even under medium greenhouse gas emission scenarios, these changes are inevitable. Urgent policy actions, including water-refuelling and drainage mitigation strategies, are required immediately to counteract increasing temperature and aridity."
+Compare increased temperature and reduced tree cover in terms of ecosystem risk,"The scenario of increased temperature would result in overall ecosystem risk increase (+68.7%), while the scenario of tree cover loss would result in no sensible change in ecosystem risk.
+
+Comparing the two, the increased temperature scenario is worse for the ecosystem status, and the tree cover loss scenario is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Temperature increase (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Scenario B**:
+Interpretation of the scenario: Tree cover loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: 0"
+Compare ecosystem risk when temperature increases by 2°C versus when precipitation decreases by 10%.,"A temperature increase of 2°C would result in an overall ecosystem risk increase (+68.7%), while a precipitation loss of 10% would result in no sensible change in ecosystem risk. Comparing the two, the temperature increase is worse for the ecosystem status, and the precipitation loss is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Temperature increase (applied absolute change: +2.0); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Scenario B**:
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.1); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Climate change poses severe risks to the biodiversity and ecosystem services of the Massaciuccoli basin. Temperatures will constantly increase, with high-temperature zones expanding to saturate the entire basin by 2100, reaching altitudes of 300–400 meters. By 2050, a significant shift in species composition will occur, triggering negative ecological and economic consequences. These environmental shifts necessitate immediate policy intervention and the implementation of water drainage and refuelling mitigation strategies to prevent the degradation of biodiversity assets."
+Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?,"The biodiversity -30% scenario would result in an overall ecosystem risk decrease (-99.1%), while the tree cover -30% scenario would result in no sensible change in ecosystem risk.
+
+Comparing the two, the tree cover -30% scenario is worse for the ecosystem status, and the biodiversity -30% scenario is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Biodiversity (applied relative change: -0.3); 
+Estimated variation in the ecosystem risk: -99.1%
+
+**Scenario B**:
+Interpretation of the scenario: Tree cover loss (applied relative change: +0.3); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Climate change poses severe risks to the species in the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic consequences. To mitigate these risks, policy-making authorities must implement immediate actions, including water drainage and refuelling strategies. These findings establish a foundation for spatial planning models to identify future ecosystem trajectories and evaluate conservation interventions. Integrating these data with climate projections and land-use scenarios enables the development of a digital twin of the study area to support preliminary management measures and awareness campaigns."
+Which contributes more to ecosystem risk: biodiversity or tree cover?,"Biodiversity (applied relative change: +0.5) would result in overall ecosystem risk increase (+83.3%), while tree cover loss (applied relative change: -0.5) would result in no sensible change in ecosystem risk.
+
+Comparing the two, the scenario involving biodiversity contributes more to ecosystem risk. The biodiversity scenario is worse for the ecosystem status, and the tree cover loss scenario is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Biodiversity (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +83.3%
+
+**Scenario B**:
+Interpretation of the scenario: Tree cover loss (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: 0"
+Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?,"An evapotranspiration increase (Atmospheric aridity increase) would result in an overall ecosystem risk decrease (-2.0%), while a precipitation decrease (Precipitation loss) would result in an overall ecosystem risk decrease (-1.3%).
+
+Comparing the two, the evapotranspiration increase has a stronger effect on reducing ecosystem risk than the precipitation decrease. Therefore, the precipitation decrease is worse for the ecosystem status, and the evapotranspiration increase is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Atmospheric aridity increase (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: -2.0%
+
+**Scenario B**:
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: -1.3%
+
+**Ecological context**
+
+Surface water chemistry is highly heterogeneous across time and space, driven by rock weathering, evaporation, precipitation, and seawater mixing. Electrical conductivity increases during the hottest and driest seasons when low precipitation and high evaporation reduce water levels. Hydrochemical facies transition from Ca-HCO3 to Ca-SO4 and Na-Cl from the southeastern sector toward the lake, shifting specifically toward Na-Cl during peak heat and aridity. In contrast, groundwater remains temporally homogeneous, confirming that surface water is influenced by multiple distinct sources and hydrochemical processes.
+
+Climate change poses a severe risk to the biodiversity and ecosystem services of the Massaciuccoli basin. A significant shift in species composition will occur by 2050, leading to profound ecological and economic degradation. Immediate policy intervention is required to mitigate these risks through water drainage and refuelling strategies to preserve biodiversity assets and maintain essential ecosystem services."
+Which scenario is worse: temperature +3°C or precipitation −20%?,"The temperature increase of +3°C would result in an overall ecosystem risk increase (+68.7%), while the precipitation loss of -20% would result in no sensible change in ecosystem risk.
+
+The temperature +3°C scenario is worse for the ecosystem status, and the precipitation -20% scenario is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Temperature increase (applied absolute change: +3.0); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Scenario B**:
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.2); 
+Estimated variation in the ecosystem risk: 0
+
+**Ecological context**
+
+Pisa experiences a Mediterranean climate characterized by a wet winter and dry summer seasonality, with humidity fluctuating between 88% in winter and 61% in summer. The region receives approximately 900 mm of annual rainfall, primarily during the fall and winter. Orographic precipitation reaches 2000 mm in the Oltre Serchio and Massarosa mountain belt, where the terrain intercepts prevailing winds from the sea. A distinct period of aridity occurs during the summer months. Prevailing NNW winds obstruct water discharge from the lake, while tides enter through the Burlamacca channel, blocking drainage and causing salinization of the palustrine area."
+Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%),"The scenario with increased tree cover (Scenario A) would result in an overall ecosystem risk decrease (-0.1%), while the scenario with reduced biodiversity (Scenario B) would result in an overall ecosystem risk decrease (-99.1%).
+
+Comparing the two, the scenario with reduced biodiversity (Scenario B) is worse for the ecosystem status, and the scenario with increased tree cover (Scenario A) is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Tree cover loss (applied relative change: -0.7); 
+Estimated variation in the ecosystem risk: -0.1%
+
+**Scenario B**:
+Interpretation of the scenario: Biodiversity (applied relative change: -0.3); 
+Estimated variation in the ecosystem risk: -99.1%
+
+**Ecological context**
+
+Climate change causes a substantial contraction and decrease in species richness in the Massaciuccoli basin. While species richness increased from 1950 to 2016, a sharp decline is certain between 2016 and future scenarios, with overall richness dropping by approximately 79% to 88%. Birds are the most severely impacted group, facing an extensive loss of species richness by 2100. In contrast, the habitat suitability for a specific insect group will increase in both the short and long term, and ""other species"" will see a significant expansion in richness.
+
+The basin will experience severe drying, with heavy precipitation becoming increasingly confined to mountain areas. These climatic shifts will fundamentally alter species composition as early as 2050, regardless of whether emissions are reduced. These changes pose a severe risk to biodiversity and the ecosystem services that depend on them, necessitating immediate mitigation actions to prevent ecological and economic degradation."
+Compare a scenario with temperature +2°C and a scenario with temperature +2°C but increased tree cover.,"The scenario with a temperature increase of +2.0 results in an overall ecosystem risk increase (+68.7%). The scenario with a temperature increase of +2.0 and tree cover loss results in an overall ecosystem risk increase (+68.7%).
+
+Comparing the two, both scenarios result in the same estimated variation in ecosystem risk. Neither scenario is worse or better than the other for the ecosystem status.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Temperature increase (applied absolute change: +2.0); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Scenario B**:
+Interpretation of the scenario: Temperature increase (applied absolute change: +2.0); Tree cover loss (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Ecological context**
+
+Annual temperatures are constantly increasing. While mountain areas maintain significantly lower temperatures through 2100, high-temperature cells will saturate the basin by 2100 under RCP4.5 and RCP8.5 scenarios, reaching altitudes of 300–400 meters. The extent of high temperatures will expand by 28.5% to 33% by 2050 and reach full basin saturation by 2100. Only a few cells will remain outside of high-temperature coverage by 2050."
+Compare climate stress and biodiversity decline as drivers of ecosystem risk.,"A temperature increase (climate stress) would result in overall ecosystem risk increase (+68.7%), while a biodiversity decrease would result in overall ecosystem risk decrease (-99.3%). 
+
+Comparing the two, the scenario involving a temperature increase is worse for the ecosystem status, while the scenario involving a biodiversity decrease is better for the ecosystem status.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Temperature increase (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +68.7%
+
+**Scenario B**:
+Interpretation of the scenario: Biodiversity (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: -99.3%
+
+**Ecological context**
+
+Climate change poses severe risks to the biodiversity and ecosystem services of the Massaciuccoli basin. Significant changes in species composition will occur by 2050, leading to profound ecological and economic consequences. Rising temperatures and increasing aridity will force aquatic and terrestrial species to migrate toward cooler, water-rich areas, while simultaneously favoring the expansion of certain insect populations. These shifts will result in a significant degradation of the basin's biodiversity assets. To prevent these impacts, policy-making authorities must implement urgent mitigation strategies, such as water-refuelling and drainage management, to counteract the accelerating trends of heat and drought."
+Compare tree-cover restoration and biodiversity conservation as risk mitigation strategies.,"Tree cover loss (Scenario A) would result in no sensible change in ecosystem risk, while biodiversity conservation (Scenario B) would result in overall ecosystem risk increase (+83.3%).
+
+Comparing the two strategies, tree cover loss is worse for the ecosystem status, and biodiversity conservation is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Tree cover loss (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: 0
+
+**Scenario B**:
+Interpretation of the scenario: Biodiversity (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: +83.3%"
+Which intervention would be more effective: increasing tree cover or reducing land-use change?,"Increasing tree cover (Scenario A) would result in no sensible change in ecosystem risk, and reducing land-use change (Scenario B) would result in no sensible change in ecosystem risk. Neither scenario is worse or better for the ecosystem status as both result in no sensible change in ecosystem risk.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Tree cover loss (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: 0
+
+**Scenario B**:
+Interpretation of the scenario: Current land use (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: 0"
+Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.,"Hydrological stress (precipitation loss) would result in an overall ecosystem risk decrease (-1.3%), while biodiversity stress (biodiversity loss) would result in an overall ecosystem risk decrease (-99.3%).
+
+Comparing the two, the biodiversity stress scenario results in a much larger reduction in ecosystem risk than the hydrological stress scenario. Therefore, the hydrological stress scenario is worse for the ecosystem status, and the biodiversity stress scenario is better.
+
+**Technical details**
+
+**Scenario A**:
+Interpretation of the scenario: Precipitation loss (applied relative change: +0.5); 
+Estimated variation in the ecosystem risk: -1.3%
+
+**Scenario B**:
+Interpretation of the scenario: Biodiversity (applied relative change: -0.5); 
+Estimated variation in the ecosystem risk: -99.3%
+
+**Ecological context**
+
+Wetlands are vital biodiversity reserves that provide essential habitats for diverse plant and animal species and serve as natural filters to improve water quality. These ecosystems are currently under severe threat from climate change and human activity, leading to a 70% global reduction in wetland area during the 20th century. Geodata collection provides the necessary foundation for policymakers to implement effective regulations and incentives for ecosystem restoration. Furthermore, this data drives educational programs and public awareness campaigns that foster sustainable behavior and promote the protection of the Massaciuccoli Lake basin."
+Is suitable habitat for Alcedo atthis fragmented or well connected?,"For Alcedo atthis, the habitat is characterized by moderate fragmentation with a dominant presence area and smaller presence areas. The connectivity is described as a dominant presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+How is habitat connectivity structured for Alcedo atthis?,"For Alcedo atthis, the habitat connectivity is characterized by a dominant presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+Is suitable habitat for Cyprinus carpio fragmented or well connected?,"For Cyprinus carpio, the habitat is characterized by moderate fragmentation with a dominant presence area and smaller presence areas. The connectivity is described as a dominant presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area"""
+How is habitat connectivity structured for Cyprinus carpio?,"For Cyprinus carpio, the habitat connectivity is characterized by a dominant presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area"""
+How reliable is the habitat suitability model for Alcedo atthis?,"For Alcedo atthis, the habitat suitability predictions can be considered reasonably reliable on the training data. The Training AUC is 0.87, which indicates good training-data discrimination between suitable and unsuitable conditions. However, this should be interpreted as training-data reliability, because no independent validation result is reported.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+What does the AUC value indicate about model performance for Alcedo atthis?,"For Alcedo atthis, the habitat suitability predictions can be considered reasonably reliable on the training data. The Training AUC is 0.87, which indicates good training-data discrimination between suitable and unsuitable conditions. However, this should be interpreted as training-data reliability, because no independent validation result is reported.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+Can the habitat suitability predictions for Alcedo atthis be considered reliable?,"For Alcedo atthis, the habitat suitability predictions can be considered reasonably reliable on the training data. The Training AUC is 0.87, which indicates good training-data discrimination between suitable and unsuitable conditions. However, this should be interpreted as training-data reliability, because no independent validation result is reported.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area""
+
+**Ecological context**
+
+Environmental niche models calculate the probability of habitat suitability for a species across all locations within a given area based on specific environmental features. These models predict habitat suitability under both current conditions and future climatic scenarios. Maximum Entropy (MaxEnt) is a high-accuracy machine learning model used to estimate changes in species richness resulting from future climate change."
+How reliable is the habitat suitability model for Cyprinus carpio?,"For Cyprinus carpio, the habitat suitability predictions can be considered reasonably reliable on the training data. The Training AUC is 0.87, which indicates good training-data discrimination between suitable and unsuitable conditions. However, this should be interpreted as training-data reliability, because no independent validation result is reported.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area""
+
+**Ecological context**
+
+Ecological niche models define a species' fundamental niche by identifying the specific environmental conditions and resources required for its survival. These models map habitat suitability by tracing a hypervolume within a vector space of environmental parameters, representing the regions where conditions fall within a species' ecological niche. Within a native area, these models determine actual species distribution, while outside the native area, they identify potential distribution. High-quality models are characterized by an Area Under the Curve (AUC) of at least 0.75, ensuring reliable spatial distribution data. The species composition is dominated by those with Medium to Medium-High commonness, which account for 72% of all species, while highly-common species make up 7% and low-commonness species comprise 21%."
+What does the AUC value indicate about model performance for Cyprinus carpio?,"For Cyprinus carpio, the habitat suitability predictions can be considered reasonably reliable on the training data. The Training AUC is 0.87, which indicates good training-data discrimination between suitable and unsuitable conditions. However, this should be interpreted as training-data reliability, because no independent validation result is reported.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area"""
+Can the habitat suitability predictions for Cyprinus carpio be considered reliable?,"For Cyprinus carpio, the habitat suitability predictions can be considered reasonably reliable on the training data. The Training AUC is 0.87, which indicates good training-data discrimination between suitable and unsuitable conditions. However, this should be interpreted as training-data reliability, because no independent validation result is reported.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area""
+
+**Ecological context**
+
+Ecological models calculate the probability of habitat suitability across all locations based on specific environmental features and climatic scenarios. MaxEnt provides high prediction accuracy for species presence and estimates species-richness changes under future climate conditions. Bayesian Networks enhance these models by incorporating species interactions, population dynamics, community structures, and ecosystem services, while quantifying uncertainty in ecosystem predictions. 
+
+The environmental conditions in the 2100-RCP8.5 scenario differ significantly from 2016 conditions, with a 20% difference in habitat similarity. MaxEnt models utilize environmental parameters—including temperature, precipitation, evapotranspiration, wind speed, and canopy cover—to define species-specific habitat thresholds. These models accurately reflect species composition and spatial patterns by adapting to data through Bayesian inference. The integration of these models allows for the precise simulation of the relationship between species distribution and ecosystem services across environmental gradients."
+How widespread is suitable habitat for Alcedo atthis across the basin?,"For Alcedo atthis, suitable habitat is moderately widespread suitable habitat, covering about 31.9% of the basin. The habitat is moderately widespread but concentrated around one dominant presence area, with a structure consisting of one dominant core presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+Does Alcedo atthis occupy a few core habitat areas or many distributed habitats?,"For Alcedo atthis, the habitat is characterized as moderately widespread suitable habitat, covering about 31.9% of the area. The spreadness is moderately widespread but concentrated around one dominant presence area, with a presence area structure consisting of one dominant core presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area""
+
+**Ecological context**
+
+Medium/Medium-Low/Medium-High commonness species constitute the largest group, accounting for 72% of all species. Highly-common species make up 7%, while Low/Very Low species comprise 21%. A species' ecological niche is defined by the specific set of resources and environmental conditions required for its presence. A species' habitat consists of regions where environmental conditions fall within this niche. Within a native area, the ecological niche defines the actual distribution, while outside the native area, it defines the potential distribution. The ecological niche exists within a vector space of environmental parameters, forming a hypervolume of subsistence conditions."
+How widespread is suitable habitat for Cyprinus carpio across the basin?,"For Cyprinus carpio, suitable habitat is classified as widespread suitable habitat, covering 45.9% of the basin. The habitat is characterized by a spreadness that is widespread but dominated by one main presence area, with a presence area structure consisting of one dominant core presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area""
+
+**Ecological context**
+
+The Massaciuccoli Lake basin hosts 180 animal species, primarily dominated by birds, which comprise 80% of the local fauna. These species represent 46% of the total reported biodiversity in the basin. Birds are the most prevalent group due to the basin's high migration importance. The species distribution is characterized by a majority of medium-commonness animals (72%), while highly-common species account for 7% and low-commonness species make up 21%. The habitat suitability of these species is defined by specific environmental parameters that constitute their fundamental ecological niches. These niches determine the actual distribution within native areas and the potential distribution in surrounding regions."
+Does Cyprinus carpio occupy a few core habitat areas or many distributed habitats?,"Cyprinus carpio occupies widespread suitable habitat, covering about 45.9% of the area. The habitat is characterized by a spreadness that is widespread but dominated by one main presence area, with a presence area structure consisting of one dominant core presence area and smaller presence areas.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area""
+
+**Ecological context**
+
+Medium/Medium-Low/Medium-High commonness species constitute the largest group, accounting for 72% of all species. Highly-common species make up 7%, while Low/Very Low species comprise 21%. A species' ecological niche is defined by the specific set of resources and environmental conditions required for its presence. A species' habitat consists of regions where environmental conditions fall within this niche. Within a native area, the ecological niche defines the actual distribution, while outside the native area, it defines the potential distribution. The ecological niche exists within a vector space of environmental parameters, forming a hypervolume of subsistence conditions."
+Is habitat suitability for Alcedo atthis controlled by one dominant environmental driver or multiple drivers?,"For Alcedo atthis, habitat suitability is not controlled by a single environmental driver alone. The strongest contributors are temperature increase (41.9%), current land use (25.3%), precipitation loss (9.9%), and tree cover density (8.5%). This indicates that multiple environmental factors contribute to the predicted suitability.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+Does a single environmental factor dominate habitat suitability for Alcedo atthis?,"For Alcedo atthis, habitat suitability is not controlled by a single environmental driver alone. The strongest contributors are temperature increase (41.9%), current land use (25.3%), precipitation loss (9.9%), and tree cover density (8.5%). This indicates that multiple environmental factors contribute to the predicted suitability.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+Are multiple environmental drivers equally important for Alcedo atthis?,"For Alcedo atthis, habitat suitability is not controlled by a single environmental driver alone. The strongest contributors are temperature increase (41.9%), current land use (25.3%), precipitation loss (9.9%), and tree cover density (8.5%). This indicates that multiple environmental factors contribute to the predicted suitability.
+
+**Technical report of the habitat analysis:**
+""Species"":""Alcedo atthis""
+""#Training samples"":37.0
+""Training AUC"":0.87
+""#Background points"":10032.0
+""Per cent contribution to habitat suitability of temperature increase"":41.91
+""Per cent contribution to habitat suitability of current land use"":25.26
+""Per cent contribution to habitat suitability of precipitation loss"":9.94
+""Per cent contribution to habitat suitability of tree cover density"":8.49
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 15754,
+  ""suitable habitat cover percentage"" : 31.9,
+  ""suitable habitat cover class"" : ""moderately widespread suitable habitat"",
+  ""number of presence areas"" : 310,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 9521,
+  ""largest presence area percentage of suitable habitat"" : 60.44,
+  ""mean presence area size cells"" : 50.82,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 34.67,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""moderately widespread but concentrated around one dominant presence area"""
+Is habitat suitability for Cyprinus carpio controlled by one dominant environmental driver or multiple drivers?,"For Cyprinus carpio, habitat suitability is not controlled by a single environmental driver alone. The strongest contributors are temperature increase (65.3%) and grassland presence (25.4%). This indicates that multiple environmental factors contribute to the predicted suitability.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area"""
+Does a single environmental factor dominate habitat suitability for Cyprinus carpio?,"For Cyprinus carpio, habitat suitability is not controlled by a single environmental driver alone. The strongest contributors are temperature increase (65.3%) and grassland presence (25.4%). This indicates that multiple environmental factors contribute to the predicted suitability.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area""
+
+**Ecological context**
+
+Ecological niche models (ENMs) define a species' fundamental ecological niche by identifying the specific set of environmental parameters required for its subsistence. These models function as predictive tools that map habitat suitability by tracing a hypervolume within a vector space of environmental variables. Within a species' native range, these models determine its actual distribution, while outside the native range, they identify the potential distribution based on suitable environmental conditions. Accurate niche modeling requires a complete set of homogeneous environmental parameters and specific species observations to successfully trace the conditions necessary for a species to survive."
+Are multiple environmental drivers equally important for Cyprinus carpio?,"For Cyprinus carpio, habitat suitability is not controlled by a single environmental driver alone. The strongest contributors are temperature increase (65.3%), and grassland presence (25.4%). This indicates that multiple environmental factors contribute to the predicted suitability.
+
+**Technical report of the habitat analysis:**
+""Species"":""Cyprinus carpio""
+""#Training samples"":7.0
+""Training AUC"":0.87
+""#Background points"":10003.0
+""Per cent contribution to habitat suitability of temperature increase"":65.27
+""Per cent contribution to habitat suitability of grassland presence"":25.39
+
+""habitat characterization"":
+
+  ""valid cells"" : 49382,
+  ""suitable cells"" : 22688,
+  ""suitable habitat cover percentage"" : 45.94,
+  ""suitable habitat cover class"" : ""widespread suitable habitat"",
+  ""number of presence areas"" : 351,
+  ""presence area structure class"" : ""one dominant core presence area and smaller presence areas"",
+  ""largest presence area cells"" : 14830,
+  ""largest presence area percentage of suitable habitat"" : 65.36,
+  ""mean presence area size cells"" : 64.64,
+  ""median presence area size cells"" : 1.0,
+  ""core to satellite mean distance cells"" : 59.79,
+  ""core to satellite distance class"" : ""distant presence areas"",
+  ""fragmentation class"" : ""moderate fragmentation with a dominant presence area and smaller presence areas"",
+  ""connectivity class"" : ""dominant presence area and smaller presence areas"",
+  ""spreadness class"" : ""widespread but dominated by one main presence area"""
