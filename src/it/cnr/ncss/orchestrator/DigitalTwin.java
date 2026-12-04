@@ -38,6 +38,11 @@ public class DigitalTwin {
 		AbstractTask task = rout.getTask();
 		try {
 			answer = task.handle(query);
+			if (answer.trim().startsWith(AbstractTask.REFORMULATE_ANSWER)) {
+				System.out.println("[MAIN] THE SYSTEM WAS UNABLE TO MANAGE THE REQUEST, LET'S TRY WITH ANOTHER TASK");
+				throw new Exception("could not manage the question");
+			}
+			
 		}catch(Exception e) {
 			e.printStackTrace();
 			System.out.println("[MAIN] ERROR WHILE HANDLING REQUEST - FALLBACK TO GENERAL CHAT");

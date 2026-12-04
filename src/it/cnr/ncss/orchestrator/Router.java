@@ -34,7 +34,7 @@ public class Router {
 		//RISK VARIATION
 		//RISK COMPARISON
 		//ENM
-		//TODO: DOUBLE CHECK THE EXAMPLE QUERIES BECAUSE THEY OVERLAP
+		//TODO: SEPARATE CONTEXT SUMMARY FROM RESULT SUMMARY
 		
 	    //String q = StringUtilsDTO.normalizeQuery(query);
 	    System.out.println("[ROUTER] routing request: "+q);
