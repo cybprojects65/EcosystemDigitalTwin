@@ -93,6 +93,48 @@ public abstract class AbstractTask {
 		}
 	}
 
+	public String summariseKBAnswer(String query) {
+
+		System.out.println("\n[RAG-GENERAL] START");
+
+		try {
+			List<String> docs = llm.retrieveDocuments(query, referenceCollection, new File(referenceFolder), top_k,
+					similarity);
+
+			System.out.println("[RAG-GENERAL] Retrieved docs: " + docs.size());
+
+			if (docs.isEmpty()) {
+				docs = null;
+			}
+
+			String context = "";
+			String raw = "";
+			if (docs != null) {
+				context = String.join("\n\n", docs.stream().toList());
+			
+				context = "Summarise the following text. Only return the summary. Do not say 'this study' or mention the research methodology. Treat all information provided as established environmental facts. Use assertive, definitive language. Avoid academic qualifiers like 'modeling suggests,' 'results show,' or 'the research indicates.' State the conclusions as certainties."
+						+ "\n"+context;
+			
+			String prompt = """
+					%s
+					""".formatted(context);
+
+			raw = llm.send(prompt);
+				
+				
+			}
+			if (raw == null || raw.isBlank() || raw.contains("Interpretation not available")) {
+				return "";
+			}
+
+			return raw.trim();
+
+		} catch (Exception e) {
+			System.out.println("[RAG-GENERAL ERROR] " + e.getMessage());
+			return "An error occurred while generating the answer.";
+		}
+	}
+
 	
 
 }

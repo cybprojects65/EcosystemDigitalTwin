@@ -99,7 +99,7 @@ public class ENMTask extends AbstractTask {
 			
 			String answer = super.generateAnswer(query);
 			
-			answer+="\n\n**Technical report of the habitat analysis:**\n"+raw;
+			answer+="\n\n**Technical report of the habitat analysis:**\n"+raw.trim();
 			
 			return answer.trim();
 

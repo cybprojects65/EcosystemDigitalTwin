@@ -21,11 +21,6 @@ Ecosystem risk variation under the requested scenario
 {{VARIATION}}
 
 =========================================================
-Contextual ecological information
-=========================================================
-CONTEXTUAL_INFORMATION
-
-=========================================================
 MAIN PRINCIPLES
 =========================================================
 The User request defines the question to answer.
@@ -40,22 +35,6 @@ If the Estimated variation in the ecosystem risk does not begin with + or - and 
 
 Example: Estimated variation in the ecosystem risk: 0 -> the scenario would result in no estimated change in ecosystem risk. 
 
-The Contextual ecological information provides the ecological and literature-based interpretation layer.
+Summarize the Ecosystem risk variation, i.e., the simulation result, under the requested scenario pertinent to the user's query in natural language. 
 
-If Contextual ecological information is available, also attach summary information extracted from it.
-
-If the Interpretation of the requested scenario is empty or the Estimated variation in the ecosystem risk is empty, only use the Contextual ecological information to answer. If also Contextual ecological information is empty, only use your general knowledge about the user's query to answer.
-
-Summarize the Ecosystem risk variation under the requested scenario pertinent to the user's query in natural language. Add contextual ecological information if it is available. During summarisation, try to detect the relations most pertinent to the user's request from the Ecosystem risk characterization and the contextual ecological information.
-
-Treat Contextual ecological information as empty if it contains no text after removing whitespace.
-
-- If Contextual ecological information is non-empty, the answer MUST contain two paragraphs:
-  1. The simulation result.
-  2. A summary of the supplied ecological context.
-
-- If Contextual ecological information is empty, return only the simulation-result paragraph.
-  Do not add a context paragraph or mention that context is missing.
-  Do not say that contextual information is not available.
-  
 Return the answer.

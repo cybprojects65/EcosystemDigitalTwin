@@ -31,12 +31,6 @@ Correlative interpretations
 {{CORRELATIVE_INTERPRETATIONS}}
 
 =========================================================
-Contextual ecological information
-=========================================================
-
-CONTEXTUAL_INFORMATION
-
-=========================================================
 MAIN PRINCIPLES
 =========================================================
 
@@ -54,10 +48,6 @@ Interpret "neutral" as "indirect relation".
 
 If there is not correlation that satisfies the user's request, becase there are only "neutral" correlations, report that "are indirectly associated through the complex variable interplay within the ecosystem".
 
-The Contextual ecological information provides the ecological and literature-based interpretation layer.
-
-If Contextual ecological information is available, also attach summary information extracted from it.
-
-Summarize the correlative information pertinent to the user's query in natural language. Add contextual ecological information if it is available. 
+Summarize the correlative information pertinent to the user's query in natural language. 
 
 Return only the answer.

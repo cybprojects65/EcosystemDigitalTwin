@@ -7,17 +7,17 @@ import it.cnr.ncss.utils.StringUtilsDTO;
 
 public class DigitalTwin {
 
-	public DigitalTwin() throws Exception{
-		
+	public DigitalTwin() throws Exception {
+
 		llm = new Llm();
 		rout = new Router(llm);
-		
+
 	}
-		
+
 	public Llm llm;
 	public Router rout;
-	
-	public String manageRequest(String query) throws Exception{
+
+	public String manageRequest(String query) throws Exception {
 
 		System.out.println("[MAIN] User's query: " + query);
 
@@ -42,8 +42,17 @@ public class DigitalTwin {
 				System.out.println("[MAIN] THE SYSTEM WAS UNABLE TO MANAGE THE REQUEST, LET'S TRY WITH ANOTHER TASK");
 				throw new Exception("could not manage the question");
 			}
-			
-		}catch(Exception e) {
+			if (!(task instanceof ChatTask)) {
+				task = new ChatTask(llm);
+
+				String contextualInformation = task.summariseKBAnswer(query);
+				if (contextualInformation != null && contextualInformation.length() > 0)
+					answer = answer + "\n\n**Ecological context**\n\n" + contextualInformation;
+				else {
+					System.out.println("[MAIN] No contextual information is available for the user query");
+				}
+			}
+		} catch (Exception e) {
 			e.printStackTrace();
 			System.out.println("[MAIN] ERROR WHILE HANDLING REQUEST - FALLBACK TO GENERAL CHAT");
 			task = new ChatTask(llm);
@@ -51,9 +60,9 @@ public class DigitalTwin {
 		}
 		long t1 = System.currentTimeMillis();
 		System.out.println("[MAIN] Request processed in (" + (t1 - t0) + " ms)");
-		//System.out.println("\nINTERPRETATION:");
-		//System.out.println(answer);
-		//System.out.println("\n---------------------------");
+		// System.out.println("\nINTERPRETATION:");
+		// System.out.println(answer);
+		// System.out.println("\n---------------------------");
 		return answer;
 
 	}
@@ -78,37 +87,44 @@ public class DigitalTwin {
 		// 30%?";
 		// String query = "Compare increased temperature and reduced tree cover in terms
 		// of ecosystem risk";
-		//String query = "Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?";
-		//String query = "give me the latest data";
-		
-		
-		//String query = "Which environmental variables are available in the dataset?";
-		//String query = "give me the latest data on temperature";
-		
-		//String query = "Assess ecosystem risk under a scenario with increased temperature and reduced precipitation.";
-		//String query = "Assess ecosystem risk under a scenario with temperature increase by 1%";
-		//
-		 //String query = "give me the latest data on precipitation";
-		//String query = "which are the latest data on tree cover that you host?";
+		// String query = "Which has a stronger effect on ecosystem risk:
+		// evapotranspiration increase or precipitation decrease?";
+		// String query = "give me the latest data";
 
-		
-		//String query = "Which environmental variables are most strongly associated with biodiversity patterns in the Massaciuccoli basin?";
-		//String query = "How could increasing temperature affect the Massaciuccoli lake ecosystem?";
-		
+		// String query = "Which environmental variables are available in the dataset?";
+		// String query = "give me the latest data on temperature";
+
+		// String query = "Assess ecosystem risk under a scenario with increased
+		// temperature and reduced precipitation.";
+		// String query = "Assess ecosystem risk under a scenario with temperature
+		// increase by 1%";
+		//
+		// String query = "give me the latest data on precipitation";
+		// String query = "which are the latest data on tree cover that you host?";
+
+		// String query = "Which environmental variables are most strongly associated
+		// with biodiversity patterns in the Massaciuccoli basin?";
+		// String query = "How could increasing temperature affect the Massaciuccoli
+		// lake ecosystem?";
+
 		// String query = "which factors increase temperature?";
 		// String query = "which factors have no effect on temperature?";
 		// String query = "Does tree cover alone control biodiversity?";
 		// String query = "How does biodiversity influence ecosystem risk in the
 		// Massaciuccoli basin?";
-		
-		//String query = "Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%).";
-		
-		//String query = 		"Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?";
-		//String query = 		"Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.";
-		String query = 		"What is the ecosystem risk if tree cover increases by 70% across the basin?";
-				
+
+		// String query = "Compare a scenario with increased tree cover (70%) and one
+		// with reduced biodiversity (−30%).";
+
+		// String query = "Which scenario produces higher ecosystem risk: biodiversity
+		// −30% or tree cover −30%?";
+		// String query = "Compare hydrological stress and biodiversity stress in terms
+		// of ecosystem resilience.";
+		//String query = "Which variables in the dataset capture the main ecological dynamics of the basin?";
+		 String query = "How widespread is suitable habitat for Cyprinus carpio across the basin?";
+				 
 		DigitalTwin dt = new DigitalTwin();
-		
+
 		String answer = dt.manageRequest(query);
 		System.out.println("\nINTERPRETATION:");
 		System.out.println(answer);
