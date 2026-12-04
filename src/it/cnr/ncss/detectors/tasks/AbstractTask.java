@@ -95,13 +95,13 @@ public abstract class AbstractTask {
 
 	public String summariseKBAnswer(String query) {
 
-		System.out.println("\n[RAG-GENERAL] START");
+		System.out.println("\n[SUMMARISATION] START");
 
 		try {
 			List<String> docs = llm.retrieveDocuments(query, referenceCollection, new File(referenceFolder), top_k,
 					similarity);
 
-			System.out.println("[RAG-GENERAL] Retrieved docs: " + docs.size());
+			System.out.println("[SUMMARISATION] Retrieved docs: " + docs.size());
 
 			if (docs.isEmpty()) {
 				docs = null;
@@ -130,11 +130,38 @@ public abstract class AbstractTask {
 			return raw.trim();
 
 		} catch (Exception e) {
-			System.out.println("[RAG-GENERAL ERROR] " + e.getMessage());
+			System.out.println("[SUMMARISATION ERROR] " + e.getMessage());
 			return "An error occurred while generating the answer.";
 		}
 	}
 
-	
+	public String produceTechnicalReport(String text) {
+
+		System.out.println("\n[TECHREP] START");
+
+		try {
+			String raw = "";
+			
+			String context = "Organise and revise the following text into a short technical structured report:"+
+					"avoid adding **Date:** [Insert Date] header"
+						+ "\n"+text;
+			
+			String prompt = """
+					%s
+					""".formatted(context);
+
+			raw = llm.send(prompt);
+				
+			if (raw == null || raw.isBlank() || raw.contains("Interpretation not available")) {
+				return text;
+			}
+
+			return raw.trim();
+
+		} catch (Exception e) {
+			System.out.println("[TECHREP ERROR] " + e.getMessage());
+			return "An error occurred while generating the answer.";
+		}
+	}
 
 }

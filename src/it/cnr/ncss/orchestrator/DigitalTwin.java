@@ -51,6 +51,11 @@ public class DigitalTwin {
 				else {
 					System.out.println("[MAIN] No contextual information is available for the user query");
 				}
+				
+				System.out.println("[MAIN] \n-------------\n Raw answer: \n"+answer+"\n-------------\n");
+				
+				answer = task.produceTechnicalReport(answer);
+				
 			}
 		} catch (Exception e) {
 			e.printStackTrace();
@@ -121,7 +126,7 @@ public class DigitalTwin {
 		// String query = "Compare hydrological stress and biodiversity stress in terms
 		// of ecosystem resilience.";
 		//String query = "Which variables in the dataset capture the main ecological dynamics of the basin?";
-		 String query = "decribe the habitat of the grey heron";
+		 String query = "How does temperature change affect biodiversity in the Massaciuccoli ecosystem?";
 				 
 		DigitalTwin dt = new DigitalTwin();
 
