@@ -14,7 +14,8 @@ public abstract class AbstractTask {
 	public String referenceCollection = "pdf_documents";
 	public String referenceFolder = "./pdfs/";
 	public Config conf = new Config();
-
+	public static String REFORMULATE_ANSWER = "Please, reformulate the question";
+	
 	public int top_k = 8;
 	public double similarity = 0.4;
 
@@ -81,7 +82,7 @@ public abstract class AbstractTask {
 			String raw = llm.send(prompt);
 
 			if (raw == null || raw.isBlank() || raw.contains("Interpretation not available")) {
-				return "Please, reformulate the question";
+				return REFORMULATE_ANSWER;
 			}
 
 			return raw.trim();

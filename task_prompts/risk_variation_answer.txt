@@ -23,7 +23,7 @@ Ecosystem risk variation under the requested scenario
 =========================================================
 Contextual ecological information
 =========================================================
-{{CONTEXTUAL_INFORMATION}}
+CONTEXTUAL_INFORMATION
 
 =========================================================
 MAIN PRINCIPLES

@@ -200,7 +200,7 @@ public class RiskComparisonTask extends AbstractTask  {
 
 		promptText = promptText.replace("{{USER_REQUEST}}", query);
 		promptText = promptText.replace("{{COMPARISON}}", raw);
-		promptText = promptText.replace("{{CONTEXTUAL_INFORMATION}}", context);
+		promptText = promptText.replace("CONTEXTUAL_INFORMATION", context);
 
 		// System.out.println("[CORRELATION] prompt:\n"+promptText);
 		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_" + uuid + ".txt"), promptText);

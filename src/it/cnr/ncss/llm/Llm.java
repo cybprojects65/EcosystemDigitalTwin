@@ -228,7 +228,7 @@ public class Llm {
 		}
 		String legacyText = StringUtilsDTO.getText(new File(promptFile));
 		legacyText = legacyText.replace("{{QUERY}}", query);
-		legacyText = legacyText.replace("{{CONTEXT}}", context);
+		legacyText = legacyText.replace("CONTEXTUAL_INFORMATION", context);
 
 		String prompt = """
 				%s

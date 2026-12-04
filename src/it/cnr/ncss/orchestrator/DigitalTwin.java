@@ -1,6 +1,7 @@
 package it.cnr.ncss.orchestrator;
 
 import it.cnr.ncss.detectors.tasks.AbstractTask;
+import it.cnr.ncss.detectors.tasks.ChatTask;
 import it.cnr.ncss.llm.Llm;
 import it.cnr.ncss.utils.StringUtilsDTO;
 
@@ -33,9 +34,16 @@ public class DigitalTwin {
 		// in " + (t01 - t0) + "ms");
 		System.out.println("[MAIN] Routed: " + Intents.valueOf(route.name()) + " in " + (t01 - t0) + "ms");
 
+		String answer = "";
 		AbstractTask task = rout.getTask();
-		String answer = task.handle(query);
-
+		try {
+			answer = task.handle(query);
+		}catch(Exception e) {
+			e.printStackTrace();
+			System.out.println("[MAIN] ERROR WHILE HANDLING REQUEST - FALLBACK TO GENERAL CHAT");
+			task = new ChatTask(llm);
+			answer = task.handle(query);
+		}
 		long t1 = System.currentTimeMillis();
 		System.out.println("[MAIN] Request processed in (" + (t1 - t0) + " ms)");
 		//System.out.println("\nINTERPRETATION:");
@@ -92,7 +100,7 @@ public class DigitalTwin {
 		
 		//String query = 		"Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?";
 		//String query = 		"Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.";
-		String query = 		"what's the habitat of kingfisher?";
+		String query = 		"which is the highest danger for biodiversity?";
 				
 		DigitalTwin dt = new DigitalTwin();
 		

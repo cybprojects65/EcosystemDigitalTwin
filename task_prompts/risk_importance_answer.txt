@@ -50,7 +50,7 @@ Ecosystem risk characterization
 Contextual ecological information
 =========================================================
 
-{{CONTEXTUAL_INFORMATION}}
+CONTEXTUAL_INFORMATION
 
 =========================================================
 MAIN PRINCIPLES
@@ -75,5 +75,7 @@ The Contextual ecological information provides the ecological and literature-bas
 If Contextual ecological information is available, also attach summary information extracted from it.
 
 Summarize the Ecosystem risk characterization pertinent to the user's query in natural language. Add contextual ecological information if it is available. During summarisation, try to detect the relations most pertinent to the user's request from the Ecosystem risk characterization and the contextual ecological information.
+
+Final check: Instead of "Please, reformulate the question" report a summary of the Contextual ecological information.
 
 Return only the final answer.

@@ -89,8 +89,7 @@ public class ENMTask extends AbstractTask {
 				raw = "Sorry, I could not manage the requested query for correlation\n";
 			} else { 
 					
-						raw = "Technical report of the habitat analysis:";
-						raw += formatReport(report);
+						raw = formatReport(report);
 			}
 
 			System.out.println("\n[ENM Task] RAW ANSWER: \n"+raw);
@@ -100,7 +99,7 @@ public class ENMTask extends AbstractTask {
 			
 			String answer = super.generateAnswer(query);
 			
-			answer+="\n\n**Complete characterisation report:**\n\n"+raw;
+			answer+="\n\n**Technical report of the habitat analysis:**\n\n"+raw;
 			
 			return answer.trim();
 
@@ -134,7 +133,7 @@ public class ENMTask extends AbstractTask {
 
 		promptText = promptText.replace("{{KNOWLEDGE}}", knowledgejson);
 		promptText = promptText.replace("{{USER_REQUEST}}", query);
-		promptText = promptText.replace("{{CONTEXT}}", context);
+		promptText = promptText.replace("CONTEXTUAL_INFORMATION", context);
 
 		String prompt = """
 				%s

@@ -208,3 +208,23 @@ hi from bologna
 good morning from italy
 good evening from italy
 good afternoon from italy
+Hello, lake assistant!
+Hi, Massaciuccoli Digital Twin!
+Good morning, digital twin.
+Good afternoon, lake assistant.
+Good evening, Massaciuccoli assistant.
+Hello, nice to be back.
+Hi, pleased to meet you.
+Greetings, lake assistant.
+Ciao, assistente del lago!
+Buongiorno, assistente!
+Buonasera, gemello digitale!
+Salve, piacere di conoscerti.
+Hey, hope you are doing well today.
+Hello there, how are you today?
+Hi again, good to see you.
+Good morning and hello!
+Hello from Pisa.
+Hi from Tuscany.
+Greetings from Massaciuccoli.
+Nice to meet you, digital twin.

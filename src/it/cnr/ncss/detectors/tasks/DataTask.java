@@ -111,7 +111,7 @@ public class DataTask extends AbstractTask {
 
 		promptText = promptText.replace("{{AVAILABLE_DATA}}", availableData);
 		promptText = promptText.replace("{{USER_REQUEST}}", query);
-		promptText = promptText.replace("{{CONTEXTUAL_INFORMATION}}", context);
+		promptText = promptText.replace("CONTEXTUAL_INFORMATION", context);
 
 		String prompt = """
 				%s

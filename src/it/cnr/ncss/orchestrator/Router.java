@@ -33,7 +33,7 @@ public class Router {
 		//RISK IMPORTANCE
 		//RISK VARIATION
 		//RISK COMPARISON
-		//TODO: ENM
+		//ENM
 		//TODO: DOUBLE CHECK THE EXAMPLE QUERIES BECAUSE THEY OVERLAP
 		
 	    //String q = StringUtilsDTO.normalizeQuery(query);

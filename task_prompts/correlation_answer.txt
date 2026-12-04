@@ -34,7 +34,7 @@ Correlative interpretations
 Contextual ecological information
 =========================================================
 
-{{CONTEXTUAL_INFORMATION}}
+CONTEXTUAL_INFORMATION
 
 =========================================================
 MAIN PRINCIPLES
