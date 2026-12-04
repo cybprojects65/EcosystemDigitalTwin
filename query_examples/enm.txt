@@ -1110,3 +1110,6 @@ Are the predicted suitable habitat patches for purple heron connected across the
 What validation information is available for the habitat suitability model for purple heron?
 How should the predicted habitat suitability map for purple heron be interpreted?
 What limitations should be considered when interpreting the habitat suitability predictions for purple heron?
+is the sheatfish present in the lake?
+is the heron present in the lake?
+does the heron live in the lake?

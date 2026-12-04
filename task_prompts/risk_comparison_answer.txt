@@ -53,6 +53,6 @@ For scenario B:
 - If the Estimated variation in the ecosystem risk begins with '+', say that the scenario would result in overall ecosystem risk increase and report in parentheses the Estimated variation in the ecosystem risk value.
 - Else say that the scenario would result in no sensible change in ecosystem risk. 
 
-The answer MUST contain a summary of the comparison between the requested scenarios. End by stating which of the two scenarios is worse for the ecosystem status and which is better. The better scenario is the one with the lowest ecosystem risk.
+The answer MUST contain a summary of the comparison between the requested scenarios. 
 
 Return the answer

@@ -50,4 +50,6 @@ If there is not correlation that satisfies the user's request, becase there are 
 
 Summarize the correlative information pertinent to the user's query in natural language. 
 
+Correction check: Instead of "neutral correlation" (or "neutral correlations" likewise) write "indirect (neutral) correlation" (or "indirect (neutral) correlations" likewise)
+
 Return only the answer.

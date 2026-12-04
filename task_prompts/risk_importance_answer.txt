@@ -62,8 +62,10 @@ If the user asks to find positive correlations, only focus on the characterising
 
 Interpret "neutral" as "indirect relation". 
 
-If there is not relation that satisfies the user's request, that the requested variable is only indirectly associated to ecosystem risk through the complex variable interplay within the ecosystem.
+If there is not relation that satisfies the user's request, that the requested variable is only indirectly associated to ecosystem risk through the complex variable interplay within the ecosystem although this information does not emerge directly from the correlation between the ecosystem variables.
 
 Summarize the Ecosystem risk characterization pertinent to the user's query in natural language. 
+
+Correction check: Instead of "neutral correlation" (or "neutral correlations" likewise) write "indirect (neutral) correlation" (or "indirect (neutral) correlations" likewise)
 
 Return only the final answer.
