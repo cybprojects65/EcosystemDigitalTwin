@@ -1,13 +1,8 @@
 package it.cnr.ncss.detectors.tasks;
 
 import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
 import java.util.UUID;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
@@ -15,17 +10,15 @@ import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
 
-import it.cnr.ncss.detectors.models.KernelShapExplainer;
-import it.cnr.ncss.detectors.models.RandomForestModel;
 import it.cnr.ncss.detectors.tasks.RiskComparisonTask.ComparisonScenario.ScenarioVariable;
 import it.cnr.ncss.detectors.tasks.RiskVariationTask.SimplifiedSimulationResultReport;
+import it.cnr.ncss.detectors.tasks.RiskVariationTask.SimulationScenario;
 import it.cnr.ncss.llm.KbManager;
 import it.cnr.ncss.llm.Llm;
 import it.cnr.ncss.utils.StringUtilsDTO;
 import it.cnr.ncss.utils.UtilsDTO;
-import weka.core.Instances;
 
-public class RiskComparisonTask extends RiskVariationTask {
+public class RiskComparisonTask extends AbstractTask  {
 
 	public RiskComparisonTask(Llm ollama) throws Exception {
 		super(ollama);
@@ -33,8 +26,11 @@ public class RiskComparisonTask extends RiskVariationTask {
 	}
 
 	public String information_extraction_json;
-	SimpleSimulationReport report;
-
+	
+	public SimplifiedSimulationResultReport reportA;
+	public SimplifiedSimulationResultReport reportB;
+	private String raw;
+	
 	public List<List<Object>> buildScenarioMatrix(List<ScenarioVariable> variables, List<List<Object>> baseline)
 			throws Exception {
 		if (variables == null) {
@@ -104,148 +100,118 @@ public class RiskComparisonTask extends RiskVariationTask {
 
 		information_extraction_json = llm.sendRequestWithJsonOutputString(question,
 				this.conf.getProperty("risk_comparison_extraction_prompt"));
-		String risk_column = conf.getProperty("risk_column");
-		String high_risk_label = conf.getProperty("high_risk_label");
-		
-		
-		KbManager kb = new KbManager();
+
 		ObjectMapper mapper = new ObjectMapper();
 		ComparisonScenario simulation = (ComparisonScenario) mapper.readValue(information_extraction_json,
 				ComparisonScenario.class);
 
+
 		// read the result
-		List<ScenarioVariable> variablesA = simulation.scenario_a;
-		
 		System.out.println("[RISK COMPARISON] processing scenario A");
+		List<ScenarioVariable> variablesA = simulation.scenario_a;
+		SimulationScenario simulationA = toRiskVariationScenario(variablesA);
+		RiskVariationTask variationA = new RiskVariationTask(this.llm);
+		reportA = variationA.projectRiskVariation(simulationA);
 		
-		List<List<Object>> baseline = kb.getFeatureMatrix();
-		List<List<Object>> scenarioA_Matrix = buildScenarioMatrix(variablesA, baseline);
 		
-		System.out.println("[RISK COMPARISON] processing scenario B");
+		System.out.println("\n[RISK COMPARISON] processing scenario B");
 		List<ScenarioVariable> variablesB = simulation.scenario_b;
-		
-		List<List<Object>> scenarioB_Matrix = buildScenarioMatrix(variablesB, baseline);
-
-		System.out.println("[RISK COMPARISON] training baseline RF");
-
-		String cached_model = new File(conf.getProperty("cache_folder"), "risk_variation_rf.bin").getAbsolutePath();
-		RandomForestModel rf = null;
-
-		try {
-
-			ObjectInputStream ooi = new ObjectInputStream(new FileInputStream(cached_model));
-			rf = (RandomForestModel) ooi.readObject();
-			ooi.close();
-			System.out.println("[RISK COMPARISON] model cached");
-		} catch (Exception e) {
-			System.out.println("[RISK COMPARISON] cached model not available");
-		}
-
-		List<List<Object>> matrix = kb.getFeatureMatrix();
-
-		if (rf == null) {
-			
-			rf = new RandomForestModel();
-			rf.trainRandomForest(matrix, kb.getFeatures(), risk_column);
-			System.out.println("[RISK COMPARISON] caching the model");
-			ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(cached_model));
-			oos.writeObject(rf);
-			oos.close();
-
-		}
-		
-		// initialise explainer
-		List<String> baselinePredictions = rf.predictClass(matrix);
-		List<String> testPreditionsA = rf.predictClass(scenarioA_Matrix);
-
-		double relativeVarA = rf.outputRelativeVariation(baselinePredictions, testPreditionsA , high_risk_label);
-		relativeVarA = UtilsDTO.toPercentage(relativeVarA);
-		System.out.println("[RISK COMPARISON] relative variation of risk in scenario A: "+relativeVarA+"%");
-		
-		
-		List<String> testPreditionsB = rf.predictClass(scenarioB_Matrix);		
-		double relativeVarB = rf.outputRelativeVariation(baselinePredictions, testPreditionsB , high_risk_label);
-		relativeVarB = UtilsDTO.toPercentage(relativeVarB);
-		System.out.println("[RISK COMPARISON] relative variation of risk in scenario B: "+relativeVarB+"%");
-		
-		SimplifiedSimulationResultReport simpleReportA = new SimplifiedSimulationResultReport();
-		simpleReportA.risk_change = UtilsDTO.roundToDigits(relativeVarA, 3)+"%";
-		simpleReportA.interpretation = "";
-		
-		for (ScenarioVariable v: variablesA) {
-			if (v.original_expression !=null && v.original_expression.trim().length()>0)
-				simpleReportA.interpretation += v.original_expression+"; ";
-		}
-		
-		SimplifiedSimulationResultReport simpleReportB = new SimplifiedSimulationResultReport();
-		simpleReportB.risk_change = UtilsDTO.roundToDigits(relativeVarB, 3)+"%";
-		simpleReportB.interpretation = "";
-		
-		for (ScenarioVariable v: variablesB) {
-			if (v.original_expression !=null && v.original_expression.trim().length()>0)
-				simpleReportB.interpretation += v.original_expression+"; ";
-		}
-		
-		report = new SimpleSimulationReport(simpleReportA, simpleReportB);
-		
-		System.out.println("[RISK COMPARISON] report:\n "+report.toJson());
+		SimulationScenario simulationB = toRiskVariationScenario(variablesB);
+		RiskVariationTask variationB = new RiskVariationTask(this.llm);
+		reportB = variationB.projectRiskVariation(simulationB);
 		
 		String answer = generateAnswer(question);
 		return answer;
 	}
-
-	
-	public static class SimpleSimulationReport {
-
-	    public SimplifiedSimulationResultReport scenario_A;
-	    public SimplifiedSimulationResultReport scenario_B;
-
-	    public SimpleSimulationReport(
-	            SimplifiedSimulationResultReport scenario_A,
-	            SimplifiedSimulationResultReport scenario_B) {
-
-	        this.scenario_A = scenario_A;
-	        this.scenario_B = scenario_B;
-	    }
-
-	    public String toJson() throws Exception {
-	        ObjectMapper mapper = new ObjectMapper();
-	        mapper.enable(SerializationFeature.INDENT_OUTPUT);
-	        return mapper.writeValueAsString(this);
-	    }
-	}
-	
 	
 	@Override
-	public String buildPrompt(String query, List<String> docs, String promptFile) throws Exception {
+	public String generateAnswer(String query) {
 
+		System.out.println("\n[RISK COMPARISON] ANSWER QUERY START");
+
+		try {
+			raw = "";
+			String rawA = "";
+			String rawB = "";
+			
+			if (reportA == null && reportB==null) {
+				raw = "";
+				return raw;
+			} else {
+				if (reportA != null) {
+			
+					rawA += RiskVariationTask.formatInterpretationSummary(reportA);
+					System.out.println("\n[RISK COMPARISON] RAW ANSWER FOR SCENARIO A: \n" + rawA);
+					raw+="**Scenario A**:\n"+rawA;
+				} if  (reportB!=null){
+				
+					rawB += RiskVariationTask.formatInterpretationSummary(reportB);
+					System.out.println("\n[RISK COMPARISON] RAW ANSWER FOR SCENARIO B: \n" + rawB);
+					raw+="\n**Scenario B**:\n"+rawB;
+				}
+				
+				String answer = super.generateAnswer(query);
+
+				answer += "\n\n**Technical details**\n\n" + raw;
+				return answer.trim();
+			}
+			
+		} catch (Exception e) {
+			System.out.println("[RISK COMPARISON ERROR] " + e.getMessage());
+			return "An error occurred while generating the answer for risk variation request.";
+		}
+	}
+
+	private SimulationScenario toRiskVariationScenario(List<ScenarioVariable> variablesA) throws Exception{
+
+		SimulationScenario simulationA  = new SimulationScenario();
+		
+		simulationA.scenario = new ArrayList<RiskVariationTask.SimulationScenario.ScenarioVariable>();
+		
+		for (ScenarioVariable variable : variablesA) {
+			
+			it.cnr.ncss.detectors.tasks.RiskVariationTask.SimulationScenario.ScenarioVariable variableVariation = new it.cnr.ncss.detectors.tasks.RiskVariationTask.SimulationScenario.ScenarioVariable();
+			variableVariation.variable = variable.variable;
+			variableVariation.original_expression = variable.original_expression;
+			variableVariation.change = new it.cnr.ncss.detectors.tasks.RiskVariationTask.SimulationScenario.Change();
+			
+			variableVariation.change.value = ""+variable.change.value;
+			variableVariation.change.unit = variable.change.unit;
+			
+			simulationA.scenario.add(variableVariation);
+			
+		}
+		
+		
+		
+		return simulationA;
+	}
+
+	public String buildPrompt(String query, List<String> docs, String promptFile) throws Exception {
 		String context = "";
 		if (docs != null) {
 			context = String.join("\n\n", docs.stream().toList());
 		}
 
 		String promptText = StringUtilsDTO.getText(new File(answerFile));
+		String uuid = "" + UUID.randomUUID();
+		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_template_" + uuid + ".txt"),
+				promptText);
 
-		String uuid = ""+UUID.randomUUID();
-		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_template_"+uuid+".txt"),promptText);
-
-		String knowledgejson = report.toJson();
-
-		promptText = promptText.replace("{{KNOWLEDGE}}", knowledgejson);
 		promptText = promptText.replace("{{USER_REQUEST}}", query);
-		promptText = promptText.replace("{{CONTEXT}}", context);
+		promptText = promptText.replace("{{COMPARISON}}", raw);
+		promptText = promptText.replace("{{CONTEXTUAL_INFORMATION}}", context);
 
-		
-		//System.out.println("[CORRELATION] prompt:\n"+promptText);
-		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_"+uuid+".txt"),promptText);
-		
+		// System.out.println("[CORRELATION] prompt:\n"+promptText);
+		java.nio.file.Files.writeString(java.nio.file.Path.of("./prompt_testing/prompt_" + uuid + ".txt"), promptText);
+
 		String prompt = """
 				%s
 				""".formatted(promptText);
 
-		//System.out.println("[RISK VARIATION] prompt:\n" + prompt);
 		return prompt;
 	}
+
 
 	@JsonIgnoreProperties(ignoreUnknown = true)
 	public static class ComparisonScenario {

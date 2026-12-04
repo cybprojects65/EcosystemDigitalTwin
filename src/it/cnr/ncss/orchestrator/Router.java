@@ -26,12 +26,15 @@ public class Router {
 	}
 	
 	public Intents lightroute(String q) throws Exception{
-		//TODO: FIRST-LEVEL TESTING DONE FOR THE FOLLOWING CATEGORIES:
+		//TODO: FIRST-LEVEL TESTING FOR THE FOLLOWING CATEGORIES:
 		//DATA
 		//CHAT/UNKNOWN
 		//CORRELATION
 		//RISK IMPORTANCE
-		//TODO: RISK VARIATION
+		//RISK VARIATION
+		//TODO: RISK COMPARISON
+		//TODO: ENM
+		//TODO: DOUBLE CHECK THE EXAMPLE QUERIES BECAUSE THEY OVERLAP
 		
 	    //String q = StringUtilsDTO.normalizeQuery(query);
 	    System.out.println("[ROUTER] routing request: "+q);

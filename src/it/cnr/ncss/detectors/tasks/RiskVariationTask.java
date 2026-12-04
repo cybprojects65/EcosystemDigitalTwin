@@ -7,7 +7,6 @@ import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
 import java.util.UUID;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
@@ -15,14 +14,12 @@ import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
 
-import it.cnr.ncss.detectors.models.KernelShapExplainer;
 import it.cnr.ncss.detectors.models.RandomForestModel;
 import it.cnr.ncss.detectors.tasks.RiskVariationTask.SimulationScenario.ScenarioVariable;
 import it.cnr.ncss.llm.KbManager;
 import it.cnr.ncss.llm.Llm;
 import it.cnr.ncss.utils.StringUtilsDTO;
 import it.cnr.ncss.utils.UtilsDTO;
-import weka.core.Instances;
 
 public class RiskVariationTask extends AbstractTask {
 
@@ -36,21 +33,14 @@ public class RiskVariationTask extends AbstractTask {
 	SimplifiedSimulationResultReport simpleReport;
 	private String raw;
 
-	@Override
-	public String handle(String question) throws Exception {
+	public SimplifiedSimulationResultReport projectRiskVariation(SimulationScenario simulation) throws Exception{
 
-		System.out.println("[RISK VARIATION] informationRetrieval through LLM");
-
-		information_extraction_json = llm.sendRequestWithJsonOutputString(question,
-				this.conf.getProperty("risk_variation_extraction_prompt"));
 		String risk_column = conf.getProperty("risk_column");
-		int trainingClassIndex = Integer.parseInt(conf.getProperty("risk_index_to_predict"));
+
 		String high_risk_label = conf.getProperty("high_risk_label");
 
 		KbManager kb = new KbManager();
-		ObjectMapper mapper = new ObjectMapper();
-		SimulationScenario simulation = (SimulationScenario) mapper.readValue(information_extraction_json,
-				SimulationScenario.class);
+		
 
 		// read the result
 		List<ScenarioVariable> variables = simulation.scenario;
@@ -151,7 +141,7 @@ public class RiskVariationTask extends AbstractTask {
 
 		System.out.println("[RISK VARIATION] relative variation of risk: " + relativeVar + "%");
 
-		simpleReport = new SimplifiedSimulationResultReport();
+		SimplifiedSimulationResultReport simpleReport = new SimplifiedSimulationResultReport();
 
 		double relative_change_rounded = UtilsDTO.roundToDigits(relativeVar, 3);
 		if (relative_change_rounded>0d)
@@ -179,53 +169,22 @@ public class RiskVariationTask extends AbstractTask {
 			}
 		}
 		System.out.println("[RISK VARIATION] report:\n " + simpleReport.toJson());
+		
+		return simpleReport;
+	}
+	
+	@Override
+	public String handle(String question) throws Exception {
 
-		// compare the means over the column against the baseline 75p without doing
-		// relative variations
-		// System.exit(0);
-		/*
-		 * System.out.println("[RISK VARIATION] explaining the relations"); //
-		 * initialise explainer KernelShapExplainer explainer = new
-		 * KernelShapExplainer(rf.getModel(), dataset, 42); Map<String, Double>
-		 * explanation = explainer.explain(dataset, trainingClassIndex);
-		 * 
-		 * double relativeVar = rf.outputRelativeVariation(baselinePredictions,
-		 * testPreditions , trainingClassIndex);
-		 * 
-		 * Map<String, Double> explanationSimulated =
-		 * explainer.explain(rf.getLatestTestSet(), trainingClassIndex);
-		 * 
-		 * relativeVar = UtilsDTO.toPercentage(relativeVar);
-		 * 
-		 * System.out.println("[RISK VARIATION] relative variation of risk: "
-		 * +relativeVar+"%");
-		 * 
-		 * 
-		 * Map<String, Double> importanceForDelta = explainer.deltaShap( explanation
-		 * ,explanationSimulated);
-		 * System.out.println("[RISK VARIATION] relative variations of shap:\n");
-		 * 
-		 * report = new SimulationResultReport( question, "ecosystem risk", new
-		 * SimulationResultReport.RiskChange("relative variation", relativeVar, "%") );
-		 * 
-		 * for (String key:importanceForDelta.keySet()) { Double val =
-		 * importanceForDelta.get(key); if (Math.abs(val)>0.1) {
-		 * 
-		 * String contrib = ""; if (Math.abs(val)>1) contrib = "major"; else contrib =
-		 * "minor";
-		 * 
-		 * if (relativeVar>0 && val>0) { System.out.println(key+" incr-> "+val+"\n");
-		 * report.addContributor( key, key, contrib, "interpretation", "dominant factor"
-		 * );
-		 * 
-		 * }else if (relativeVar<0 && val<0) {
-		 * 
-		 * System.out.println(key+" decr-> "+val+"\n"); report.addContributor( key, key,
-		 * contrib, "interpretation", "dominant factor" );
-		 * 
-		 * } } }
-		 * 
-		 */
+		System.out.println("[RISK VARIATION] informationRetrieval through LLM");
+
+		information_extraction_json = llm.sendRequestWithJsonOutputString(question,
+				this.conf.getProperty("risk_variation_extraction_prompt"));
+		ObjectMapper mapper = new ObjectMapper();
+		SimulationScenario simulation = (SimulationScenario) mapper.readValue(information_extraction_json,
+				SimulationScenario.class);
+		
+		simpleReport = projectRiskVariation(simulation);
 
 		String answer = generateAnswer(question);
 		return answer;
@@ -265,14 +224,14 @@ public class RiskVariationTask extends AbstractTask {
 
 	}
 
-	private String formatInterpretationSummary(SimplifiedSimulationResultReport simpleReport) {
+	public static String formatInterpretationSummary(SimplifiedSimulationResultReport simpleReport) {
 
 		String request_interpretation = simpleReport.interpretation;
 		String risk_change = simpleReport.risk_change;
 
 		StringBuffer sb = new StringBuffer();
 
-		sb.append("Interpretation of the requested scenario: " + request_interpretation + "\n");
+		sb.append("Interpretation of the scenario: " + request_interpretation + "\n");
 		sb.append("Estimated variation in the ecosystem risk: " + risk_change + "\n");
 
 		return sb.toString();

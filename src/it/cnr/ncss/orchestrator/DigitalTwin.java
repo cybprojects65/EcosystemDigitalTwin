@@ -88,8 +88,12 @@ public class DigitalTwin {
 		// String query = "How does biodiversity influence ecosystem risk in the
 		// Massaciuccoli basin?";
 		
-		String query = "Can you assess ecosystem risk if climatic stress increases but habitat cover improves?";
+		//String query = "Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%).";
 		
+		//String query = 		"Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?";
+		String query = 		"Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.";
+		
+				
 		DigitalTwin dt = new DigitalTwin();
 		
 		String answer = dt.manageRequest(query);

@@ -50,11 +50,11 @@ Summarize the Ecosystem risk variation under the requested scenario pertinent to
 
 Treat Contextual ecological information as empty if it contains no text after removing whitespace.
 
-- If context is non-empty, the answer MUST contain two paragraphs:
+- If Contextual ecological information is non-empty, the answer MUST contain two paragraphs:
   1. The simulation result.
   2. A summary of the supplied ecological context.
 
-- If context is empty, return only the simulation-result paragraph.
+- If Contextual ecological information is empty, return only the simulation-result paragraph.
   Do not add a context paragraph or mention that context is missing.
   Do not say that contextual information is not available.
   
