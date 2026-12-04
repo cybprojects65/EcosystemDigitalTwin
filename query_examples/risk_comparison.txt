@@ -478,3 +478,52 @@ Compare Ecosystem risk predictions for scenario A with Grassland presence record
 Which produces a lower predicted Ecosystem risk: scenario A with Grassland presence recorded and lower Precipitation loss or scenario B with Grassland presence absent and higher Precipitation loss?
 Compare Ecosystem risk predictions for scenario A with higher Land use increase and Tree cover loss recorded against scenario B with lower Land use increase and no Tree cover loss recorded; hold unspecified inputs fixed.
 Which produces a lower predicted Ecosystem risk: scenario A with higher Land use increase and Tree cover loss recorded or scenario B with lower Land use increase and no Tree cover loss recorded?
+What happens to ecosystem risk when temperature increases from 0°C to +1°C?
+What happens to ecosystem risk when temperature increases from 0°C to +2°C?
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?
+What happens to ecosystem risk when temperature changes from +1°C to +4°C?
+What happens to ecosystem risk when precipitation changes from 0% to -10%?
+What happens to ecosystem risk when precipitation changes from 0% to -20%?
+What happens to ecosystem risk when precipitation changes from 0% to -30%?
+What happens to ecosystem risk when precipitation changes from -10% to -40%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 90%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 50%?
+What happens to ecosystem risk when biodiversity increases from 70% to 100%?
+What happens to ecosystem risk when tree cover increases from 30% to 50%?
+What happens to ecosystem risk when tree cover increases from 30% to 70%?
+What happens to ecosystem risk when tree cover decreases from 70% to 30%?
+What happens to ecosystem risk when tree cover decreases from 60% to 20%?
+What happens to ecosystem risk when grassland cover decreases from 80% to 40%?
+What happens to ecosystem risk when grassland cover increases from 40% to 80%?
+What happens to ecosystem risk when evapotranspiration increases by 25%?
+What happens to ecosystem risk when land imperviousness changes from 10% to 30%?
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?
+What happens to ecosystem risk when precipitation changes from 0% to -20%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
+What happens to ecosystem risk when tree cover increases from 30% to 70%?
+What happens to ecosystem risk when evapotranspiration increases by 25%?
+What happens to ecosystem risk when temperature increases from 0°C to +1°C?
+What happens to ecosystem risk when temperature increases from 0°C to +2°C?
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?
+What happens to ecosystem risk when temperature changes from +1°C to +4°C?
+What happens to ecosystem risk when precipitation changes from 0% to -10%?
+What happens to ecosystem risk when precipitation changes from 0% to -20%?
+What happens to ecosystem risk when precipitation changes from 0% to -30%?
+What happens to ecosystem risk when precipitation changes from -10% to -40%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 90%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 50%?
+What happens to ecosystem risk when biodiversity increases from 70% to 100%?
+What happens to ecosystem risk when tree cover increases from 30% to 50%?
+What happens to ecosystem risk when tree cover increases from 30% to 70%?
+What happens to ecosystem risk when tree cover decreases from 70% to 30%?
+What happens to ecosystem risk when tree cover decreases from 60% to 20%?
+What happens to ecosystem risk when grassland cover decreases from 80% to 40%?
+What happens to ecosystem risk when grassland cover increases from 40% to 80%?
+What happens to ecosystem risk when evapotranspiration increases by 25%?
+What happens to ecosystem risk when land imperviousness changes from 10% to 30%?
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?
+What happens to ecosystem risk when precipitation changes from 0% to -20%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
+What happens to ecosystem risk when tree cover increases from 30% to 70%?

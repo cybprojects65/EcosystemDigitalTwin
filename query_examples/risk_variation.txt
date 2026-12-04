@@ -79,26 +79,6 @@ What is the ecosystem risk if evapotranspiration rises and biodiversity remains 
 What is the ecosystem risk if tree cover declines but vegetation productivity increases?
 What is the ecosystem risk if land imperviousness increases while precipitation decreases?
 What is the ecosystem risk if grassland presence decreases while tree cover increases?
-What happens to ecosystem risk when temperature increases from 0°C to +1°C?
-What happens to ecosystem risk when temperature increases from 0°C to +2°C?
-What happens to ecosystem risk when temperature increases from 0°C to +3°C?
-What happens to ecosystem risk when temperature changes from +1°C to +4°C?
-What happens to ecosystem risk when precipitation changes from 0% to -10%?
-What happens to ecosystem risk when precipitation changes from 0% to -20%?
-What happens to ecosystem risk when precipitation changes from 0% to -30%?
-What happens to ecosystem risk when precipitation changes from -10% to -40%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 90%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 50%?
-What happens to ecosystem risk when biodiversity increases from 70% to 100%?
-What happens to ecosystem risk when tree cover increases from 30% to 50%?
-What happens to ecosystem risk when tree cover increases from 30% to 70%?
-What happens to ecosystem risk when tree cover decreases from 70% to 30%?
-What happens to ecosystem risk when tree cover decreases from 60% to 20%?
-What happens to ecosystem risk when grassland cover decreases from 80% to 40%?
-What happens to ecosystem risk when grassland cover increases from 40% to 80%?
-What happens to ecosystem risk when evapotranspiration increases by 25%?
-What happens to ecosystem risk when land imperviousness changes from 10% to 30%?
 Can you assess ecosystem risk if climatic stress increases but habitat cover improves?
 Can you assess ecosystem risk if habitat degradation worsens but biodiversity remains stable?
 Can you assess ecosystem risk if biodiversity improves but evapotranspiration increases?
@@ -179,11 +159,6 @@ What is the ecosystem risk if temperature decreases by 1°C but precipitation de
 What is the ecosystem risk if evapotranspiration increases substantially?
 What is the ecosystem risk if evapotranspiration increases by 25%?
 What is the ecosystem risk if tree cover decreases substantially?
-What happens to ecosystem risk when temperature increases from 0°C to +3°C?
-What happens to ecosystem risk when precipitation changes from 0% to -20%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
-What happens to ecosystem risk when tree cover increases from 30% to 70%?
-What happens to ecosystem risk when evapotranspiration increases by 25%?
 How does ecosystem risk change when temperature increases by 1°C?
 How does ecosystem risk change when temperature increases by 2°C?
 How does ecosystem risk change when precipitation decreases by 10%?
@@ -278,26 +253,6 @@ What is the ecosystem risk if evapotranspiration rises and biodiversity remains 
 What is the ecosystem risk if tree cover declines but vegetation productivity increases?
 What is the ecosystem risk if land imperviousness increases while precipitation decreases?
 What is the ecosystem risk if grassland presence decreases while tree cover increases?
-What happens to ecosystem risk when temperature increases from 0°C to +1°C?
-What happens to ecosystem risk when temperature increases from 0°C to +2°C?
-What happens to ecosystem risk when temperature increases from 0°C to +3°C?
-What happens to ecosystem risk when temperature changes from +1°C to +4°C?
-What happens to ecosystem risk when precipitation changes from 0% to -10%?
-What happens to ecosystem risk when precipitation changes from 0% to -20%?
-What happens to ecosystem risk when precipitation changes from 0% to -30%?
-What happens to ecosystem risk when precipitation changes from -10% to -40%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 90%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 50%?
-What happens to ecosystem risk when biodiversity increases from 70% to 100%?
-What happens to ecosystem risk when tree cover increases from 30% to 50%?
-What happens to ecosystem risk when tree cover increases from 30% to 70%?
-What happens to ecosystem risk when tree cover decreases from 70% to 30%?
-What happens to ecosystem risk when tree cover decreases from 60% to 20%?
-What happens to ecosystem risk when grassland cover decreases from 80% to 40%?
-What happens to ecosystem risk when grassland cover increases from 40% to 80%?
-What happens to ecosystem risk when evapotranspiration increases by 25%?
-What happens to ecosystem risk when land imperviousness changes from 10% to 30%?
 Can you assess ecosystem risk if climatic stress increases but habitat cover improves?
 Can you assess ecosystem risk if habitat degradation worsens but biodiversity remains stable?
 Can you assess ecosystem risk if biodiversity improves but evapotranspiration increases?
@@ -378,10 +333,6 @@ What is the ecosystem risk if temperature decreases by 1°C but precipitation de
 What is the ecosystem risk if evapotranspiration increases substantially?
 What is the ecosystem risk if evapotranspiration increases by 25%?
 What is the ecosystem risk if tree cover decreases substantially?
-What happens to ecosystem risk when temperature increases from 0°C to +3°C?
-What happens to ecosystem risk when precipitation changes from 0% to -20%?
-What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
-What happens to ecosystem risk when tree cover increases from 30% to 70%?
 What happens to ecosystem risk when evapotranspiration increases by 25%?
 How does ecosystem risk change when temperature increases by 1°C?
 How does ecosystem risk change when temperature increases by 2°C?
