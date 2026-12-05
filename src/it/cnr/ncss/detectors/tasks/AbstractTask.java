@@ -18,12 +18,13 @@ public abstract class AbstractTask {
 	
 	public int top_k = 8;
 	public double similarity = 0.4;
-
+	public boolean produce_tech_report = false;
 	public AbstractTask(Llm ollama) throws Exception {
 
 		top_k = Integer.parseInt(conf.getProperty("top_k"));
 		similarity = Double.parseDouble(conf.getProperty("similarity"));
-
+		produce_tech_report = Boolean.parseBoolean("produce_tech_report");
+				
 		this.llm = ollama;
 	}
 

@@ -54,8 +54,11 @@ public class DigitalTwin {
 				
 				System.out.println("[MAIN] \n-------------\n Raw answer: \n"+answer+"\n-------------\n");
 				
-				answer = task.produceTechnicalReport(answer);
-				
+				//TODO: enable or disable the techrep from the configuration and reimplement it as a behaviour manager
+				if (task.produce_tech_report) {
+					System.out.println("[MAIN] producing techrep");
+					answer = task.produceTechnicalReport(answer);
+				}
 			}
 		} catch (Exception e) {
 			e.printStackTrace();
@@ -126,7 +129,7 @@ public class DigitalTwin {
 		// String query = "Compare hydrological stress and biodiversity stress in terms
 		// of ecosystem resilience.";
 		//String query = "Which variables in the dataset capture the main ecological dynamics of the basin?";
-		 String query = "How does temperature change affect biodiversity in the Massaciuccoli ecosystem?";
+		 String query = "What would happen if the lake's water level increased by 30 cm?";
 				 
 		DigitalTwin dt = new DigitalTwin();
 
