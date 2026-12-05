@@ -54,7 +54,6 @@ public class DigitalTwin {
 				
 				System.out.println("[MAIN] \n-------------\n Raw answer: \n"+answer+"\n-------------\n");
 				
-				//TODO: enable or disable the techrep from the configuration and reimplement it as a behaviour manager
 				if (task.produce_tech_report) {
 					System.out.println("[MAIN] producing techrep");
 					answer = task.produceTechnicalReport(answer);
