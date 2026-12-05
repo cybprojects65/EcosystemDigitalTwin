@@ -128,7 +128,7 @@ public class DigitalTwin {
 		// String query = "Compare hydrological stress and biodiversity stress in terms
 		// of ecosystem resilience.";
 		//String query = "Which variables in the dataset capture the main ecological dynamics of the basin?";
-		 String query = "What would happen if the lake's water level increased by 30 cm?";
+		 String query = "How does biodiversity affect ecosystem stability?";
 				 
 		DigitalTwin dt = new DigitalTwin();
 
